@@ -1193,6 +1193,15 @@ bool8 MetatileBehavior_IsCrackedFloorHole(u8 metatileBehavior)
         return FALSE;
 }
 
+// FRLG's Victory Road floor switches (see HandleBoulderActivateVictoryRoadSwitch)
+bool8 MetatileBehavior_IsStrengthButton(u8 metatileBehavior)
+{
+    if (metatileBehavior == MB_STRENGTH_BUTTON)
+        return TRUE;
+    else
+        return FALSE;
+}
+
 bool8 MetatileBehavior_IsCrackedFloor(u8 metatileBehavior)
 {
     if (metatileBehavior == MB_CRACKED_FLOOR)

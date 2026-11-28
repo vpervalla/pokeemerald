@@ -1,0 +1,30 @@
+#!/bin/bash
+# bwalk "U1 L5 D*1 ..." : walk boulder_plan.py's moves one tile at a time. A token with * pushes a boulder (STRENGTH must be
+# on first: face a boulder, A, YES). After each step a wild battle is handled: a new
+# species is caught (ULTRA BALLs under the bag cursor), anything else fought (SWITCH=auto TYPES=move). Stops when the
+# position does not change on a plain step (prints "blocked").
+D=$(dirname "$0")
+pos(){ st | head -1 | sed 's/.*pos (\([0-9]*\),\([0-9]*\)).*/\1 \2/'; }
+battle(){
+  inbattle | grep -q battle || return
+  w=$(python3 "$D/../newwild.py" 2>/dev/null)
+  case "$w" in NEW*) echo "new wild $w: catch"; for t in 1 2 3 4 5 6 7 8; do inbattle | grep -q battle || break; ballthrow >/dev/null 2>&1; done;; esac
+  inbattle | grep -q battle && AUTOLEAD=0 SWITCH=auto TYPES=move fight 0 40 | tail -1 | cut -c1-100
+  for i in 1 2 3; do g B w40 >/dev/null; done
+}
+for tok in $1; do
+  d=${tok:0:1}; n=${tok//[!0-9]/}; push=0; [[ $tok == *"*"* ]] && push=1
+  for i in $(seq $n); do
+    read x0 y0 < <(pos)
+    if [ $push = 1 ]; then
+      g h${d}8 w30 >/dev/null; g w40 >/dev/null
+    else
+      g ${d}1 w14 >/dev/null
+    fi
+    battle
+    read x1 y1 < <(pos)
+    if [ "$x0,$y0" = "$x1,$y1" ]; then g ${d}1 w14 >/dev/null; battle; read x1 y1 < <(pos); fi
+    if [ "$x0,$y0" = "$x1,$y1" ]; then echo "blocked at ($x1,$y1) going $d ($tok)"; exit 1; fi
+  done
+done
+echo "at $(pos)"

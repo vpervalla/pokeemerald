@@ -1090,3 +1090,24 @@ int SetCableClubWarp(void)
     SetupWarp(&gMapHeader, GetWarpEventAtMapPosition(&gMapHeader, &position), &position);
     return 0;
 }
+
+// From FRLG: a boulder pushed onto a floor switch (MB_STRENGTH_BUTTON) runs the switch's coord event script. Those events
+// (Victory Road) have a trigger value the player never meets, so only a boulder starts them.
+void HandleBoulderActivateVictoryRoadSwitch(u16 x, u16 y)
+{
+    int i;
+    const struct CoordEvent *events = gMapHeader.events->coordEvents;
+    int n = gMapHeader.events->coordEventCount;
+
+    if (MetatileBehavior_IsStrengthButton(MapGridGetMetatileBehaviorAt(x, y)))
+    {
+        for (i = 0; i < n; i++)
+        {
+            if (events[i].x + MAP_OFFSET == x && events[i].y + MAP_OFFSET == y)
+            {
+                ScriptContext_SetupScript(events[i].script);
+                LockPlayerFieldControls();
+            }
+        }
+    }
+}

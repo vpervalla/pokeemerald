@@ -31,7 +31,7 @@ enum {
     MB_UNUSED_SOOTOPOLIS_DEEP_WATER_2,
     MB_STAIRS_OUTSIDE_ABANDONED_SHIP,
     MB_SHOAL_CAVE_ENTRANCE,
-    MB_UNUSED_1D,
+    MB_STRENGTH_BUTTON, // FRLG: a Victory Road floor switch, pressed by a boulder pushed onto it
     MB_UNUSED_1E,
     MB_UNUSED_1F,
     MB_ICE,

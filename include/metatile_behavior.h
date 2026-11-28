@@ -122,6 +122,7 @@ bool8 MetatileBehavior_IsMossdeepGymWarp(u8 metatileBehavior);
 bool8 MetatileBehavior_IsSurfableFishableWater(u8 metatileBehavior);
 bool8 MetatileBehavior_IsMtPyreHole(u8 metatileBehavior);
 bool8 MetatileBehavior_IsCrackedFloorHole(u8 metatileBehavior);
+bool8 MetatileBehavior_IsStrengthButton(u8 metatileBehavior);
 bool8 MetatileBehavior_IsCrackedFloor(u8 metatileBehavior);
 bool8 MetatileBehavior_IsMuddySlope(u8 metatileBehavior);
 bool8 MetatileBehavior_IsBumpySlope(u8 metatileBehavior);

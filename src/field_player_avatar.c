@@ -10,6 +10,7 @@
 #include "fieldmap.h"
 #include "menu.h"
 #include "metatile_behavior.h"
+#include "field_control_avatar.h"
 #include "overworld.h"
 #include "party_menu.h"
 #include "random.h"
@@ -1631,6 +1632,7 @@ static bool8 PushBoulder_End(struct Task *task, struct ObjectEvent *player, stru
     {
         ObjectEventClearHeldMovementIfFinished(player);
         ObjectEventClearHeldMovementIfFinished(boulder);
+        HandleBoulderActivateVictoryRoadSwitch(boulder->currentCoords.x, boulder->currentCoords.y);
         gPlayerAvatar.preventStep = FALSE;
         UnlockPlayerFieldControls();
         DestroyTask(FindTaskIdByFunc(Task_PushBoulder));
