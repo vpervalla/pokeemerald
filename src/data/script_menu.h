@@ -1101,6 +1101,14 @@ const u8 *const gStdStrings[] =
     [STDSTRING_BATTLE_ARENA] = gText_BattleArena,
     [STDSTRING_BATTLE_PIKE] = gText_BattlePike,
     [STDSTRING_BATTLE_PYRAMID] = gText_BattlePyramid,
+    [STDSTRING_BOULDER_BADGE] = gText_KantoBoulderBadge,
+    [STDSTRING_CASCADE_BADGE] = gText_KantoCascadeBadge,
+    [STDSTRING_THUNDER_BADGE] = gText_KantoThunderBadge,
+    [STDSTRING_RAINBOW_BADGE] = gText_KantoRainbowBadge,
+    [STDSTRING_SOUL_BADGE] = gText_KantoSoulBadge,
+    [STDSTRING_MARSH_BADGE] = gText_KantoMarshBadge,
+    [STDSTRING_VOLCANO_BADGE] = gText_KantoVolcanoBadge,
+    [STDSTRING_EARTH_BADGE] = gText_KantoEarthBadge,
 };
 
 static const u8 sLinkServicesMultichoiceIds[] =

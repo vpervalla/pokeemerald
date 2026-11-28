@@ -721,6 +721,14 @@ extern const u8 gText_BattleArena[];
 extern const u8 gText_BattleFactory[];
 extern const u8 gText_BattlePike[];
 extern const u8 gText_BattlePyramid[];
+extern const u8 gText_KantoBoulderBadge[];
+extern const u8 gText_KantoCascadeBadge[];
+extern const u8 gText_KantoThunderBadge[];
+extern const u8 gText_KantoRainbowBadge[];
+extern const u8 gText_KantoSoulBadge[];
+extern const u8 gText_KantoMarshBadge[];
+extern const u8 gText_KantoVolcanoBadge[];
+extern const u8 gText_KantoEarthBadge[];
 extern const u8 gText_RankingHall[];
 extern const u8 gText_ExchangeService[];
 

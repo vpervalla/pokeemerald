@@ -2729,21 +2729,13 @@ static const u8 sText_TimeDay[] = _("DAY");
 static const u8 sText_TimeEvening[] = _("EVENING");
 static const u8 sText_TimeNight[] = _("NIGHT");
 
-static const u8 sText_KantoBoulderBadge[] = _("BOULDERBADGE");
-static const u8 sText_KantoCascadeBadge[] = _("CASCADEBADGE");
-static const u8 sText_KantoThunderBadge[] = _("THUNDERBADGE");
-static const u8 sText_KantoRainbowBadge[] = _("RAINBOWBADGE");
-static const u8 sText_KantoSoulBadge[] = _("SOULBADGE");
-static const u8 sText_KantoMarshBadge[] = _("MARSHBADGE");
-static const u8 sText_KantoVolcanoBadge[] = _("VOLCANOBADGE");
-static const u8 sText_KantoEarthBadge[] = _("EARTHBADGE");
 
 static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] =
 {
     [SCROLL_MULTI_KANTO_BADGES] =
     {
-        sText_KantoBoulderBadge, sText_KantoCascadeBadge, sText_KantoThunderBadge, sText_KantoRainbowBadge,
-        sText_KantoSoulBadge, sText_KantoMarshBadge, sText_KantoVolcanoBadge, sText_KantoEarthBadge,
+        gText_KantoBoulderBadge, gText_KantoCascadeBadge, gText_KantoThunderBadge, gText_KantoRainbowBadge,
+        gText_KantoSoulBadge, gText_KantoMarshBadge, gText_KantoVolcanoBadge, gText_KantoEarthBadge,
         gText_Exit
     },
     [SCROLL_MULTI_KANTO_SILPH_CO_FLOORS] =

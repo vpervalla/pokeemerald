@@ -1226,6 +1226,14 @@ const u8 gText_BattleFactory[] = _("BATTLE FACTORY");
 const u8 gText_BattleArena[] = _("BATTLE ARENA");
 const u8 gText_BattlePike[] = _("BATTLE PIKE");
 const u8 gText_BattlePyramid[] = _("BATTLE PYRAMID");
+const u8 gText_KantoBoulderBadge[] = _("BOULDERBADGE");
+const u8 gText_KantoCascadeBadge[] = _("CASCADEBADGE");
+const u8 gText_KantoThunderBadge[] = _("THUNDERBADGE");
+const u8 gText_KantoRainbowBadge[] = _("RAINBOWBADGE");
+const u8 gText_KantoSoulBadge[] = _("SOULBADGE");
+const u8 gText_KantoMarshBadge[] = _("MARSHBADGE");
+const u8 gText_KantoVolcanoBadge[] = _("VOLCANOBADGE");
+const u8 gText_KantoEarthBadge[] = _("EARTHBADGE");
 
 ALIGNED(4) const u8 gText_FacilitySingle[] = _("{STR_VAR_1} SINGLE");
 ALIGNED(4) const u8 gText_FacilityDouble[] = _("{STR_VAR_1} DOUBLE");
