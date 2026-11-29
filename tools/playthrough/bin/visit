@@ -1,0 +1,14 @@
+#!/bin/bash
+# visit X Y : walk next to the object at (X,Y) (mgo1: wild battles handled), face it and press A; a trainer battle that
+# starts (talked to, or spotted on the way) is fought (AUTOLEAD=0 SWITCH=auto TYPES=1), then the text is closed.
+# Prints the first text box and how it ended.
+D=$(dirname "$0")
+fightit(){ for i in 1 2 3 4 5; do inbattle | grep -q battle && break; g A w60 >/dev/null; done
+  inbattle | grep -q battle && AUTOLEAD=0 SWITCH=auto TYPES=1 fight 0 60 | tail -1 | cut -c1-160
+  for i in 1 2 3; do g A w40 B w40 >/dev/null; done; }
+out=$(act1 "$1" "$2" 2>&1); echo "$out" | tail -1 | cut -c1-140
+inbattle | grep -q battle && fightit
+python3 "$D/../tx.py" 2>/dev/null | head -1 | grep -qiE "!|\?" && { g A w60 >/dev/null; inbattle | grep -q battle && fightit; }
+for i in 1 2 3; do g A w30 B w30 >/dev/null; done
+inbattle | grep -q battle && fightit
+st | head -1

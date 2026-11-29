@@ -23,11 +23,11 @@ WT = os.path.join(ROOT, "docs", "walkthrough")
 
 PAGES = []
 STATUS = {
-    "where": "Viridian City, Pokémon Center (Earth Badge won)",
-    "party": "Blastoise L50, Dragonair L50, Gengar L50, Venusaur L50, Charizard L51, Snorlax L55",
+    "where": "Indigo Plateau, Pokémon Center (the League entrance)",
+    "party": "Gengar L51, Blastoise L52, Dragonair L52, Charizard L53, Venusaur L53, Snorlax L56",
     "badges": "8",
-    "time": "≈237h",
-    "save": "Viridian Center (ethan_earth_badge)",
+    "time": "≈240h",
+    "save": "Indigo Plateau Center (ethan_indigo_plateau)",
 }
 
 TYPE_COL = {"Normal": "#9aa0a8", "Fire": "#e0642e", "Water": "#4f8fdf", "Electric": "#d9a21b", "Grass": "#5aa04a", "Ice": "#5fb8c4",

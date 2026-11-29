@@ -532,6 +532,12 @@ The repo's `.gitignore` has `*.sa*`, so commit saves with `git add -f`.
 | `saves/ethan_cape_brink.sav` | Cape Brink house, ROM with bugs 7 and 8 fixed: PP MAX (underfoot) and RARE CANDY found. |
 | `saves/ethan_meteorite.sav` | Two Island Center: the bikers and Paxton beaten (Three Island), Bond Bridge swept, LOSTELLE rescued in Berry Forest, the METEORITE delivered (MOON STONE). Gengar, Blastoise, Venusaur, Dragonair L49. Not caught yet: the Berry Forest and Bond Bridge species. |
 | `saves/ethan_earth_badge.sav` | Viridian Center: all eight Viridian Gym trainers and GIOVANNI beaten (EARTH BADGE, 8th; TM26 EARTHQUAKE), the hidden MACHO BRACE under his tile. Blastoise, Dragonair, Gengar, Venusaur L50, Charizard L51, Snorlax L55. |
+| `saves/ethan_league_gate.sav` | Route 22's League gate: Blue's late battle won (Dragonair and Charizard fainted, healed at Viridian). Saved before the bug 9 rebuild. |
+| `saves/ethan_route23.sav` | Route 23 at Victory Road's door: ARBOK caught, LEAF beaten, party patched with items; 30 ULTRA BALLs bought at Cinnabar. |
+| `saves/ethan_victory_road_1f.sav` | Victory Road 1F on the bug 10 ROM: switch pressed, both trainers, TM02, RARE CANDY, both hidden items; SANDSLASH, MAROWAK caught. |
+| `saves/ethan_victory_road_2f.sav` | Victory Road 2F (3,19) after switch 1, saved before the bug 11 rebuild. |
+| `saves/ethan_victory_road_3f.sav` | Victory Road 3F after the switch, COLBY and CAROLINE. |
+| `saves/ethan_indigo_plateau.sav` | Indigo Plateau Center, healed: Victory Road done but DAWSON (2F) and the GUARD SPEC; GOLBAT caught; VENUSAUR knows SYNTHESIS. MACHOKE not caught. Next: the Elite Four. |
 | `saves/ethan_celadon.sav` | Celadon City streets swept (Leaf beaten, Ether, PP Up), ALAKAZAM L33 with CALM MIND; VENUSAUR L34, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L27, PIKACHU L34; ¥21807. Buildings not visited: Department Store, Game Corner (Silph Scope), Mansion (Tea), Gym (Erika). |
 | `saves/ethan_route12.sav` | Route 12's lookout (gatehouse 2F): Route 10 finished (Mark and the Max Ether need SURF), Route 12 swept down to the sleeping SNORLAX (4 fishermen, the young couple, the hidden Hyper Potion), TM27 taken; VENUSAUR L34, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L27, ALAKAZAM L32, PIKACHU L33; ¥19827. TM48 (18,36) unreachable; the wild grass is south of the Snorlax. |
 | `saves/ethan_route8.sav` | Route 8, in the west gatehouse (the Saffron guard wants TEA): Route 8 and the Underground Path's east tunnel swept (all trainers, 3 berries, 7 hidden items), GROWLITHE and VULPIX caught; VENUSAUR L33, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L26, ALAKAZAM L32, PIKACHU L33; ¥14531. Next: the tunnel's west end leads to Route 7 and Celadon. |
@@ -663,6 +669,15 @@ A rebuild moves code addresses, and a savestate (`cur.ss`, `hist/`) keeps pointe
 ## Surfing routes
 
 `PATH_SURF=1` makes `path.py` treat surfable water as open; `sgoto X Y` walks or surfs to a tile (answers the SURF prompt at a shoreline, fights interruptions, throws ULTRA BALLs at new wild species via `newwild.py` and `ballthrow`). Trainers that swim over after spotting you stay in their new place and block the old path.
+
+## Strength puzzles: `boulder_plan.py` and `bwalk`
+
+`boulder_plan.py MAP PX PY [GX GY]` is a small Sokoban search over the map's collision and elevations: the goal is a boulder on one of the map's floor switches (or on GX,GY), `REACH="X,Y"` the player on a tile, `HOLE=1` a boulder dropped into a hole. Rock barriers from the map's `SetRockBarrier` scripts count as walls (`OPEN="X,Y ..."` once opened); `BOULDERS="X,Y ..."` gives the boulders' current tiles and `GONE="X,Y ..."` objects that moved. `bwalk "U1 L5 D*1 ..."` walks the plan (a `*` token pushes), fighting or catching wild POKéMON on the way. STRENGTH must be switched on first on every map (face a boulder, A, YES). Push only as far as the plan says: one extra push boxed Victory Road 1F's RARE CANDY in (leaving the floor and coming back resets the boulders that are not on a switch).
+
+- **The savestate history stopped counting** (every call writes `hist/55623.ss`), so there is no undo: save in-game before a puzzle.
+- **Double battles** (Victory Road's RAY & TYRA) are not handled by `fight`: press A one box at a time with a screenshot, pick FIGHT and the move by hand.
+- **Tutors and learn prompts:** pressing A through a tutor's text answers its YES/NO questions; stop at "Teach which POKéMON?" with B (the tutor keeps the offer).
+- **Check move PP before a long dungeon:** BLASTOISE's SURF ran out on Victory Road 3F.
 
 ## FLY from the TOWN MAP
 

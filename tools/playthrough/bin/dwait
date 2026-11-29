@@ -1,0 +1,9 @@
+#!/bin/bash
+# dwait : in a double battle, press through messages until an action menu ("What will X do?") or the battle ends.
+for i in $(seq ${1:-40}); do
+  t=$(python3 "$(dirname "$0")/../tx.py" 2>/dev/null | head -1)
+  inbattle | grep -q battle || { echo "battle over"; exit 0; }
+  case "$t" in *"What will"*) echo "$t" | sed 's/?/ /g'; exit 0;; *"Choose a"*|*"Stop learning"*|*"Delete a move"*|*"trying to"*) echo "PROMPT: $t"; exit 0;; esac
+  g A w40 >/dev/null
+done
+echo "still going"

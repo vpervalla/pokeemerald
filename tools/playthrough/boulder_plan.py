@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """boulder_plan.py MAP PX PY [GX GY] : plan Strength pushes on one map (a small Sokoban search).
+With HOLE=1 the goal is a boulder dropped into a hole.
 With REACH="X,Y" the goal is the player standing on (X,Y) instead (pushing boulders out of the way as needed).
+Rock barriers from the map's SetRockBarrier scripts are walls (OPEN="X,Y ..." for the opened ones).
 BOULDERS="X,Y ..." gives the boulders' current tiles. GONE="X,Y ..." lists objects that are no longer where the map puts them (a trainer who walked over).
 The state is the player's tile and every boulder's tile; a move walks one tile, and walking into a boulder pushes it if the
 tile beyond is open (no collision, no object, not a warp). Without a goal, the goal is any boulder resting on one of the
@@ -15,7 +17,15 @@ L = {l["id"]: l for l in json.load(open(R + "/data/layouts/layouts.json"))["layo
 w, h = L["width"], L["height"]
 b = np.frombuffer(open(R + "/" + L["blockdata_filepath"], "rb").read(), dtype="<u2").reshape(h, w)
 wall = ((b >> 10) & 3) != 0
+wall = wall.copy()
 elev = (b >> 12) & 0xF
+# rock barriers the map's on-load script puts up until its switch is pressed (setmetatile X, Y, ..., 1); OPEN="X,Y ..." = gone
+_scr = open(f"{R}/data/maps/{name}/scripts.inc").read()
+_open = {tuple(map(int, s.split(","))) for s in os.environ.get("OPEN", "").split()}
+for blk in re.findall(r"SetRockBarrier\w*::(.*?)return", _scr, re.S):
+    for bx_, by_ in re.findall(r"setmetatile (\d+), (\d+), \w+, 1", blk):
+        if (int(bx_), int(by_)) not in _open:
+            wall[int(by_), int(bx_)] = True
 boulders = tuple(sorted((o["x"], o["y"]) for o in mj["object_events"] if "BOULDER" in o["graphics_id"]
                         and not os.environ.get("SKIP_" + str(o["x"]) + "_" + str(o["y"]))))
 if os.environ.get("BOULDERS"):      # where the boulders are now, if they were pushed earlier
@@ -23,6 +33,18 @@ if os.environ.get("BOULDERS"):      # where the boulders are now, if they were p
 others = {(o["x"], o["y"]) for o in mj["object_events"] if "BOULDER" not in o["graphics_id"]}
 others -= {tuple(map(int, s.split(","))) for s in os.environ.get("GONE", "").split()}
 warps = {(wp["x"], wp["y"]) for wp in mj["warp_events"]}
+# holes (MB_CRACKED_FLOOR_HOLE): a boulder pushed in falls to the floor below (HandleBoulderFallThroughHole)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from render import tileset_dir
+_BEH = [m.group(1) for m in re.finditer(r"^\s*(MB_\w+)", open(R + "/include/constants/metatile_behaviors.h").read(), re.M)]
+_pa, _sa = [np.frombuffer(open(tileset_dir(ts) + "/metatile_attributes.bin", "rb").read(), dtype="<u2")
+            for ts in (L["primary_tileset"], L["secondary_tileset"])]
+_NM = 640 if "Kanto" in L["primary_tileset"] else 512
+def _beh(x, y):
+    m = int(b[y, x]) & 0x3FF
+    return _BEH[int(_pa[m]) & 0xFF] if m < _NM else _BEH[int(_sa[m - _NM]) & 0xFF]
+holes = {wp for wp in warps if _beh(*wp) == "MB_CRACKED_FLOOR_HOLE"}
+HOLE = os.environ.get("HOLE")      # goal: a boulder dropped into a hole
 if len(sys.argv) > 5:
     goals = {(int(sys.argv[4]), int(sys.argv[5]))}
 else:
@@ -41,7 +63,7 @@ q = deque([start])
 while q:
     s = q.popleft()
     (x, y), bs = s
-    if (REACH and (x, y) == REACH) or (not REACH and any(bb in goals for bb in bs)):
+    if (REACH and (x, y) == REACH) or (HOLE and len(bs) < len(boulders)) or (not REACH and not HOLE and any(bb in goals for bb in bs)):
         out = []
         while prev[s]:
             p, m = prev[s]; out.append(m); s = p
@@ -60,6 +82,11 @@ while q:
             continue
         if (nx, ny) in bs:
             bx, by = nx + dx, ny + dy
+            if (bx, by) in holes:
+                n = ((nx, ny), tuple(sorted(bb for bb in bs if bb != (nx, ny))))   # it falls through
+                if n not in prev:
+                    prev[n] = (s, (m, True)); q.append(n)
+                continue
             if not free(bx, by) or not step_ok(nx, ny, bx, by) or (bx, by) in bs or (bx, by) in warps:
                 continue
             n = ((nx, ny), tuple(sorted([bb for bb in bs if bb != (nx, ny)] + [(bx, by)])))

@@ -17,10 +17,12 @@
    - His team (the game's data): **PIDGEY L9** (Tackle, Sand-Attack) and **SQUIRTLE L9** (Tackle, Tail Whip). Both fall to THUNDERSHOCK: four turns, ¥144, PIKACHU L10. ![Battle](img/04_blue_battle.png)
    - After the fight: "I heard the POKéMON LEAGUE is crawling with tough TRAINERS. I have to figure out how to get past them. You should quit dawdling and get a move on!" ![After](img/04_blue_after.png)
 
+5. **Blue again** (third visit, with the eight badges; the Route 22 scene var is 3 after GIOVANNI): the same trigger at (33,5). "What? ETHAN!? What a surprise to see you here! So you're going to the POKéMON LEAGUE? You collected all the BADGES, too?" His team: PIDGEOT L47, RHYHORN L45, GROWLITHE L45, EXEGGCUTE L45, ALAKAZAM L47 and BLASTOISE L53. DRAGONAIR and CHARIZARD fainted (BLASTOISE was paralyzed); CHARIZARD (FLAMETHROWER) took the ALAKAZAM, VENUSAUR's RAZOR LEAF the BLASTOISE. "That loosened me up. I'm ready for the POKéMON LEAGUE! ETHAN, you need more practice. But hey, you know that!" ¥1 908. Back to the Viridian Center to heal, then the gate at (8,5): [League gate](04_route_22--league_gate.md).
+
 ## Party after
 
 PIKACHU L10, MANKEY L13 after the second visit (the first visit left PIKACHU L6, MANKEY L4). Money ¥394 after the fight.
 
 ## Bugs
 
-None found. Not done: the League gate (needs the eight badges).
+None found. The League gate is on its own page.

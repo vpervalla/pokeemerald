@@ -1111,3 +1111,18 @@ void HandleBoulderActivateVictoryRoadSwitch(u16 x, u16 y)
         }
     }
 }
+
+// From FRLG: a boulder pushed onto a hole (MB_CRACKED_FLOOR_HOLE, FRLG's MB_FALL_WARP) falls through: it is removed (its own
+// hide flag is set) and the boulder it lands as on the floor below is revealed (Victory Road 3F, Seafoam Islands).
+void HandleBoulderFallThroughHole(struct ObjectEvent *object)
+{
+    if (MapGridGetMetatileBehaviorAt(object->currentCoords.x, object->currentCoords.y) == MB_CRACKED_FLOOR_HOLE)
+    {
+        u16 reveal = GetBoulderRevealFlagByLocalIdAndMap(object->localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
+
+        PlaySE(SE_FALL);
+        RemoveObjectEventByLocalIdAndMap(object->localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
+        if (reveal != 0)
+            FlagClear(reveal);
+    }
+}

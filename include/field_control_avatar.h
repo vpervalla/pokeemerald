@@ -34,5 +34,6 @@ const u8 *GetInteractedLinkPlayerScript(struct MapPosition *position, u8 metatil
 const u8 *GetCoordEventScriptAtMapPosition(struct MapPosition *position);
 void ClearPoisonStepCounter(void);
 void HandleBoulderActivateVictoryRoadSwitch(u16 x, u16 y);
+void HandleBoulderFallThroughHole(struct ObjectEvent *object);
 
 #endif // GUARD_FIELDCONTROLAVATAR_H

@@ -406,6 +406,11 @@ def cmd_objects(args):
             if script in SHARED_SCRIPTS:
                 obj["script"] = script
                 stats["shared"] += 1
+                # a boulder that falls through a hole keeps the flag of the boulder it reveals on the floor below
+                # (FRLG's trainer_type field, see HandleBoulderFallThroughHole)
+                if str(o.get("trainer_type", "")).startswith("FLAG_"):
+                    obj["trainer_type"] = o["trainer_type"]
+                    flags.add(o["trainer_type"])
             elif re.search(r"^\s*finditem\s", body, re.M):
                 lines = ["\t" + l.strip() for l in body.strip().splitlines() if l.strip().startswith("finditem")] + ["\tend"]
                 stats["item"] += 1

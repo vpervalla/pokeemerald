@@ -1,0 +1,12 @@
+{
+ "trainers": [],
+ "items": [],
+ "wild": [],
+ "sub": "The League entrance",
+ "title": "Indigo Plateau",
+ "tab": "Indigo Plateau",
+ "map": {
+  "name": "IndigoPlateau_Exterior",
+  "markers": []
+ }
+}

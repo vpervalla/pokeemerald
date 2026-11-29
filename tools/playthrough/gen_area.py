@@ -133,6 +133,11 @@ AREAS = {
     "45_three_island": ["ThreeIsland", "ThreeIsland_Port"],
     "46_bond_bridge": ["ThreeIsland_BondBridge"],
     "47_berry_forest": ["ThreeIsland_BerryForest"],
+    "04_route_22--league_gate": ["Route22_NorthEntrance"],
+    "48_route_23": ["Route23"],
+    "49_victory_road": ["KantoVictoryRoad_1F", "VictoryRoad_2F", "VictoryRoad_3F"],
+    "50_indigo_plateau": ["IndigoPlateau_Exterior"],
+    "50_indigo_plateau--pokemon_center": ["IndigoPlateau_PokemonCenter_1F"],
 }
 
 
