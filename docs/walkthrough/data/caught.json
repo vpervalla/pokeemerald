@@ -1,14 +1,14 @@
 {
  "mons": [
   {
-   "species": "dragonite",
-   "id": 149,
-   "nick": "DRAGONITE",
-   "metloc": 136,
-   "mapsec": "MAPSEC_KANTO_SAFARI_ZONE",
-   "metlevel": 21,
-   "exp": 273955,
-   "level": 60,
+   "species": "gengar",
+   "id": 94,
+   "nick": "GENGAR",
+   "metloc": 140,
+   "mapsec": "MAPSEC_POKEMON_TOWER",
+   "metlevel": 15,
+   "exp": 234863,
+   "level": 62,
    "where": "party"
   },
   {
@@ -34,14 +34,14 @@
    "where": "party"
   },
   {
-   "species": "gengar",
-   "id": 94,
-   "nick": "GENGAR",
-   "metloc": 140,
-   "mapsec": "MAPSEC_POKEMON_TOWER",
-   "metlevel": 15,
-   "exp": 225134,
-   "level": 61,
+   "species": "dragonite",
+   "id": 149,
+   "nick": "DRAGONITE",
+   "metloc": 136,
+   "mapsec": "MAPSEC_KANTO_SAFARI_ZONE",
+   "metlevel": 21,
+   "exp": 273955,
+   "level": 60,
    "where": "party"
   },
   {

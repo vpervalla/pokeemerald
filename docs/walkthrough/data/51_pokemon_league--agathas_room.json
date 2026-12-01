@@ -1,0 +1,75 @@
+{
+ "trainers": [
+  {
+   "name": "Elite Four Agatha",
+   "hint": "Prize ¥5800. <b>Beaten.</b>",
+   "team": [
+    [
+     "gengar",
+     54,
+     "Shadow Punch, Confuse Ray, Toxic, Double Team"
+    ],
+    [
+     "golbat",
+     54,
+     "Confuse Ray, Poison Fang, Air Cutter, Bite"
+    ],
+    [
+     "haunter",
+     53,
+     "Hypnosis, Dream Eater, Curse, Mean Look"
+    ],
+    [
+     "arbok",
+     56,
+     "Sludge Bomb, Screech, Iron Tail, Bite"
+    ],
+    [
+     "gengar",
+     58,
+     "Shadow Ball, Sludge Bomb, Hypnosis, Nightmare"
+    ]
+   ]
+  },
+  {
+   "name": "Elite Four Agatha",
+   "hint": "Prize ¥7400. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "gengar",
+     72,
+     "Shadow Ball, Psychic, Confuse Ray, Hypnosis"
+    ],
+    [
+     "crobat",
+     72,
+     "Sludge Bomb, Air Cutter, Shadow Ball, Confuse Ray"
+    ],
+    [
+     "misdreavus",
+     72,
+     "Shadow Ball, Psychic, Thunderbolt, Attract"
+    ],
+    [
+     "arbok",
+     73,
+     "Sludge Bomb, Earthquake, Giga Drain, Double Team"
+    ],
+    [
+     "gengar",
+     74,
+     "Shadow Ball, Psychic, Thunderbolt, Sludge Bomb"
+    ]
+   ]
+  }
+ ],
+ "items": [],
+ "wild": [],
+ "sub": "Gengar alone",
+ "title": "Agatha's room",
+ "tab": "Agatha",
+ "map": {
+  "name": "PokemonLeague_AgathasRoom",
+  "markers": []
+ }
+}

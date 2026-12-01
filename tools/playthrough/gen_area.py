@@ -140,6 +140,7 @@ AREAS = {
     "50_indigo_plateau--pokemon_center": ["IndigoPlateau_PokemonCenter_1F"],
     "51_pokemon_league--loreleis_room": ["PokemonLeague_LoreleisRoom"],
     "51_pokemon_league--brunos_room": ["PokemonLeague_BrunosRoom"],
+    "51_pokemon_league--agathas_room": ["PokemonLeague_AgathasRoom"],
 }
 
 

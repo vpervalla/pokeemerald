@@ -23,11 +23,11 @@ WT = os.path.join(ROOT, "docs", "walkthrough")
 
 PAGES = []
 STATUS = {
-    "where": "Pokémon League, Bruno's room (Lorelei and Bruno beaten)",
-    "party": "Dragonite, Charizard, Blastoise, Gengar L61, Snorlax, Venusaur (L60)",
+    "where": "Pokémon League, Agatha's room (Lorelei, Bruno, Agatha beaten)",
+    "party": "Gengar L62, Charizard, Blastoise, Dragonite, Snorlax, Venusaur (L60)",
     "badges": "8",
     "time": "≈240h",
-    "save": "Bruno's room (ethan_bruno)",
+    "save": "Agatha's room (ethan_agatha)",
 }
 
 TYPE_COL = {"Normal": "#9aa0a8", "Fire": "#e0642e", "Water": "#4f8fdf", "Electric": "#d9a21b", "Grass": "#5aa04a", "Ice": "#5fb8c4",
