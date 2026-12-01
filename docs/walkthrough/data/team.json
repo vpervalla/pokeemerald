@@ -239,7 +239,7 @@
    "nature": "Adamant (+Attack, −Sp. Atk)",
    "ability": "Inner Focus",
    "met": "Kanto Safari Zone (Center pond, SUPER ROD), wild DRATINI L21 on the fifth try; nature edited to Adamant at your request; DRAGONAIR at L30, DRAGONITE at L55 (RARE CANDY, at your request)",
-   "role": "The physical Dragon (Adamant): EARTHQUAKE and DRAGON CLAW from TMs, WING ATTACK, SLAM.",
+   "role": "The physical Dragon (Adamant): EARTHQUAKE and DRAGON CLAW from TMs, WING ATTACK, THUNDERPUNCH (set by the save editor; its tutor is in Hoenn).",
    "stats": [
     [
      "HP",
@@ -274,11 +274,11 @@
    ],
    "moves": [
     [
-     "Slam",
-     "Normal",
-     "80",
-     "75%",
-     "20/20"
+     "Thunderpunch",
+     "Electric",
+     "75",
+     "100%",
+     "15/15"
     ],
     [
      "Wing Attack",

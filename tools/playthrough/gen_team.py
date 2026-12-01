@@ -29,7 +29,7 @@ MET = {
     "kadabra": "Route 24, wild Abra L10 (raised to L16 on Route 6 by swapping out on turn 1; no Rare Candy)",
 }
 ROLE = {
-    "dragonite": "The physical Dragon (Adamant): EARTHQUAKE and DRAGON CLAW from TMs, WING ATTACK, SLAM.",
+    "dragonite": "The physical Dragon (Adamant): EARTHQUAKE and DRAGON CLAW from TMs, WING ATTACK, THUNDERPUNCH (set by the save editor; its tutor is in Hoenn).",
     "charizard": "The Fire special attacker: FLAMETHROWER, WING ATTACK, SLASH, SMOKESCREEN; holds LEFTOVERS.",
     "venusaur": "The Grass support: SLEEP POWDER, SYNTHESIS, RAZOR LEAF, GROWTH.",
     "dragonair": "The Dragon in training (goal: DRAGONITE at L55): SLAM, DRAGON RAGE, THUNDER WAVE, TWISTER; holds the DRAGON SCALE.",
