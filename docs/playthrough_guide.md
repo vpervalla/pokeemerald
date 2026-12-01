@@ -491,7 +491,7 @@ City, …), one per area. What worked:
 
 ## Rule: always update the walkthrough artifact
 
-After **every** change to the run (progress in the game, a save edit, a fix, a page or note edited), rebuild the page and republish it **to the same artifact** (https://claude.ai/artifact/EerWUz3b86kyU7rnav7LYM, from the same scratchpad file so the URL stays): run the generators in order (`gen_caught.py`, `gen_team.py`, `gen_area.py` for the areas touched; the team page only changes through `gen_team.py`, whose per-species notes need updating when a member evolves or changes moves), update `STATUS`, `build_walkthrough.py OUT.html`, then publish. Do it in the same turn as the commit and push, even for a small change, and say the new version in the reply.
+After **every** change to the run (progress in the game, a save edit, a fix, a page or note edited), rebuild the page and republish it **to the same artifact** (https://claude.ai/artifact/EerWUz3b86kyU7rnav7LYM, from the same scratchpad file so the URL stays): add a link for each new place on the start page's Kanto map (`data/00_start.json`, `kmap.spots[].page` = the page's slug, e.g. `victory-road`); run the generators in order (`gen_caught.py`, `gen_team.py`, `gen_area.py` for the areas touched; the team page only changes through `gen_team.py`, whose per-species notes need updating when a member evolves or changes moves), update `STATUS`, `build_walkthrough.py OUT.html`, then publish. Do it in the same turn as the commit and push, even for a small change, and say the new version in the reply.
 
 ## Rule: HM moves
 
