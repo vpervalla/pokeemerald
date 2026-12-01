@@ -489,13 +489,17 @@ City, …), one per area. What worked:
 - `python3 tools/playthrough/gen_caught.py` reads the party and all PC boxes of `cur.ss` (species, level when met, the map section stored in each Pokémon, box) and the Pokédex owned bits into `data/caught.json`; then `gen_area.py` writes each area's **Pokémon caught here** panel and the list of wild species still missing there (walking, or surf/rod), and the team page gets an **In the PC** strip. Run the order **gen_caught, gen_team, gen_area, build**. Gifts and special catches are named in `HOW` inside `gen_area.py`.
 - Every route page must list **all** its trainers with their teams; if a page has none, the area has none (check `AREAS`).
 
+## Rule: always update the walkthrough artifact
+
+After **every** change to the run (progress in the game, a save edit, a fix, a page or note edited), rebuild the page and republish it **to the same artifact** (https://claude.ai/artifact/EerWUz3b86kyU7rnav7LYM, from the same scratchpad file so the URL stays): run the generators, update `STATUS`, `build_walkthrough.py OUT.html`, then publish. Do it in the same turn as the commit and push, even for a small change, and say the new version in the reply.
+
 ## Rule: HM moves
 
 In this build there is **no need to teach HM moves** to a party Pokémon: field moves (CUT and the like) can be used without a move slot. Teach an HM move only when it is **actually strong in battle**, like SURF. (CHARMELEON had GROWL replaced by CUT on the S.S. Anne before this was known; GROWL was a dead move, so nothing was lost, but do not repeat it.) Update the notes if a field move turns out not to work without the move.
 
 ## Rule: no Rare Candies
 
-**Never use a RARE CANDY** (two were used early on, on PIKACHU and ZUBAT; no more). Level Pokémon with **wild battles in grass near a Pokémon Center** and heal there between rounds. `lvlabra TARGET` is the loop used for ABRA (Route 6 grass, Center at Vermilion): it heals whenever a member is under 40%. A weak Pokémon is raised by leading it and switching to a strong one on turn 1 (`SWITCH=1 RESHARE=1 fight`), so both get experience. Keep RARE CANDIES in the bag (they can be sold or kept).
+**Never use a RARE CANDY** (two were used early on, on PIKACHU and ZUBAT; no more). Level Pokémon with **wild battles in grass near a Pokémon Center** and heal there between rounds. `lvlabra TARGET` is the loop used for ABRA (Route 6 grass, Center at Vermilion): it heals whenever a member is under 40%. A weak Pokémon is raised by leading it and switching to a strong one on turn 1 (`SWITCH=1 RESHARE=1 fight`), so both get experience. Keep RARE CANDIES in the bag (they can be sold or kept). Exceptions only when the user asks: the L45 Snorlax candy, and the whole team to L60 before the Elite Four (2026-12-01).
 
 ## Saves
 

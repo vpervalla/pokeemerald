@@ -21,3 +21,7 @@ description: Play this ROM (the kanto-hoenn build) headless in an emulator and r
 5. At the end of a leg: save in the game, copy `$PLAY_DIR/game.sav` to `saves/<name>.sav`,
    `git add -f` it (`.gitignore` matches `*.sa*`), and add the row to the guide's Saves table.
    Add anything new you learned about the game or the tools to the guide.
+
+## Always update the walkthrough artifact
+
+Whenever anything changes (game progress, a save edit, a bug fix, a page edit), rebuild the walkthrough and republish it to the same artifact (https://claude.ai/artifact/EerWUz3b86kyU7rnav7LYM) in the same turn as the commit and push: see "Rule: always update the walkthrough artifact" in `docs/playthrough_guide.md`.
