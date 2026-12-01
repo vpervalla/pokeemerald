@@ -8,6 +8,9 @@ R = os.path.abspath(os.path.join(HERE, "..", ".."))
 OUT = os.path.join(R, "docs", "walkthrough", "data", "team.json")
 
 MET = {
+    "dragonite": "Kanto Safari Zone (Center pond, SUPER ROD), wild DRATINI L21 on the fifth try; nature edited to Adamant at your request; DRAGONAIR at L30, DRAGONITE at L55 (RARE CANDY, at your request)",
+    "charizard": "Mt. Moon B2F, the cornered wild CHARMANDER L10 (Luna's quest); CHARMELEON, then CHARIZARD at L36",
+    "venusaur": "Vermilion house: the BULBASAUR L20 rescued in Viridian Forest (gift); IVYSAUR, then VENUSAUR at L32",
     "dragonair": "Kanto Safari Zone (Center pond, SUPER ROD), wild DRATINI L21 on the fifth try; nature edited to Adamant at your request; raised on the Cycling Road trainers and Route 18, evolved at L30",
     "blastoise": "Gift: the SQUIRTLE of the Cerulean house (Nugget Bridge); evolved into WARTORTLE, then into BLASTOISE at L36 (RARE CANDY)",
     "snorlax": "Route 12 bridge, woken with the POKé FLUTE, wild L30 (Quiet, Immunity, LEFTOVERS)",
@@ -26,9 +29,12 @@ MET = {
     "kadabra": "Route 24, wild Abra L10 (raised to L16 on Route 6 by swapping out on turn 1; no Rare Candy)",
 }
 ROLE = {
+    "dragonite": "The physical Dragon (Adamant): EARTHQUAKE and DRAGON CLAW from TMs, WING ATTACK, SLAM.",
+    "charizard": "The Fire special attacker: FLAMETHROWER, WING ATTACK, SLASH, SMOKESCREEN; holds LEFTOVERS.",
+    "venusaur": "The Grass support: SLEEP POWDER, SYNTHESIS, RAZOR LEAF, GROWTH.",
     "dragonair": "The Dragon in training (goal: DRAGONITE at L55): SLAM, DRAGON RAGE, THUNDER WAVE, TWISTER; holds the DRAGON SCALE.",
-    "blastoise": "The Water type: WATER GUN, BUBBLE, PROTECT, RAIN DANCE; wants SURF (HM03) or a stronger Water move.",
-    "snorlax": "The bulky Normal type (140 HP, Sp. Def 77) that replaced PIKACHU: HEADBUTT, YAWN, REST and SNORE as caught; wants BODY SLAM or a TM.",
+    "blastoise": "The Water type: SURF, SKULL BASH, PROTECT, RAIN DANCE; the answer to Fire, Rock and Ground.",
+    "snorlax": "The bulky Normal type (272 HP at L60): BODY SLAM, BRICK BREAK, EARTHQUAKE (TM), REST; holds LEFTOVERS.",
     "pikachu": "The Electric answer to Water types (Misty's STARYU); fast but fragile.",
     "mankey": "The Fighting type: FURY SWIPES replaced SCRATCH; hits Normal and Rock hard.",
     "butterfree": "The status support: SLEEP POWDER decided Misty's STARMIE; CONFUSION is the attack.",
@@ -38,7 +44,7 @@ ROLE = {
     "alakazam": "The Psychic special attacker (73 Sp. Atk at L24): CONFUSION and PSYBEAM, DISABLE; REFLECT was declined.",
     "wartortle": "The Water type (BUBBLE, WATER GUN): the Surf candidate and the answer to Fire and Ground; BLASTOISE at L36. Swapped in for PIDGEOTTO.",
     "ivysaur": "The Grass/Poison type: RAZOR LEAF, SLEEP POWDER, POISONPOWDER; the Grass answer to Water. Swapped in for BUTTERFREE (boxed).",
-    "gengar": "The Ghost/Poison special attacker (82 Sp. Atk, Modest): the goal of the Kanto run; double-exchanged from HAUNTER at the Lavender Center trader.",
+    "gengar": "The Ghost/Poison special attacker (Modest): SHADOW BALL, THUNDERBOLT (TM), PSYCHIC, HYPNOSIS; holds the EXP. SHARE.",
     "haunter": "The GENGAR goal: Modest HAUNTER L25 (raised alone on Tower 5F beside the purified zone); the Vermilion sailor's double exchange makes it GENGAR.",
     "gastly": "The GENGAR goal: Modest (+Sp. Atk, -Atk), needs L25 for HAUNTER and then a trade (the Vermilion sailor's double exchange).",
     "kadabra": "The Psychic special attacker; it evolves into ALAKAZAM by trade. Swapped in for ZUBAT.",
