@@ -10,4 +10,5 @@
 
 1. GENGAR in front (your plan). "BLUE: Hey, ETHAN! I was looking forward to seeing you, ETHAN. My rival should be strong to keep me sharp..."
 2. Turn 1 was lost: a stray A press picked SHADOW BALL, which does not affect the Normal-type PIDGEOT; PIDGEOT's AERIAL ACE took GENGAR to 126/167. Turn 2: **THUNDERBOLT** knocked PIDGEOT out in one hit.
-3. BLUE sent out ALAKAZAM: the battle is paused here for your call (in progress, not saved).
+3. BLUE sent out ALAKAZAM; your call: GENGAR's **SHADOW BALL**, which knocked it out in one hit before it moved (GENGAR still 126/167).
+4. BLUE sent out ARCANINE: paused for your call (in progress, not saved).
