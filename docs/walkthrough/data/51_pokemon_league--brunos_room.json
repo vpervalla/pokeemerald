@@ -1,0 +1,75 @@
+{
+ "trainers": [
+  {
+   "name": "Elite Four Bruno",
+   "hint": "Prize ¥5600. <b>Beaten.</b>",
+   "team": [
+    [
+     "onix",
+     51,
+     "Earthquake, Rock Tomb, Iron Tail, Roar"
+    ],
+    [
+     "hitmonchan",
+     53,
+     "Sky Uppercut, Mach Punch, Rock Tomb, Counter"
+    ],
+    [
+     "hitmonlee",
+     53,
+     "Mega Kick, Foresight, Brick Break, Facade"
+    ],
+    [
+     "onix",
+     54,
+     "Double Edge, Earthquake, Iron Tail, Sand Tomb"
+    ],
+    [
+     "machamp",
+     56,
+     "Cross Chop, Bulk Up, Scary Face, Rock Tomb"
+    ]
+   ]
+  },
+  {
+   "name": "Elite Four Bruno",
+   "hint": "Prize ¥7300. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "steelix",
+     71,
+     "Earthquake, Iron Tail, Crunch, Rock Tomb"
+    ],
+    [
+     "hitmonchan",
+     71,
+     "Sky Uppercut, Mach Punch, Rock Slide, Counter"
+    ],
+    [
+     "hitmonlee",
+     71,
+     "Mega Kick, Foresight, Earthquake, Rock Slide"
+    ],
+    [
+     "steelix",
+     72,
+     "Earthquake, Iron Tail, Crunch, Dragon Breath"
+    ],
+    [
+     "machamp",
+     73,
+     "Cross Chop, Earthquake, Brick Break, Rock Slide"
+    ]
+   ]
+  }
+ ],
+ "items": [],
+ "wild": [],
+ "sub": "Dragonite alone",
+ "title": "Bruno's room",
+ "tab": "Bruno",
+ "map": {
+  "name": "PokemonLeague_BrunosRoom",
+  "markers": []
+ }
+}
