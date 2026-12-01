@@ -538,6 +538,7 @@ The repo's `.gitignore` has `*.sa*`, so commit saves with `git add -f`.
 | `saves/ethan_victory_road_2f.sav` | Victory Road 2F (3,19) after switch 1, saved before the bug 11 rebuild. |
 | `saves/ethan_victory_road_3f.sav` | Victory Road 3F after the switch, COLBY and CAROLINE. |
 | `saves/ethan_indigo_plateau.sav` | Indigo Plateau Center, healed: Victory Road done but DAWSON (2F) and the GUARD SPEC; GOLBAT caught; VENUSAUR knows SYNTHESIS. MACHOKE not caught. Next: the Elite Four. |
+| `saves/ethan_level60.sav` | Indigo Plateau Center: the whole team L60 by Rare Candies (7 left), DRAGONITE (EARTHQUAKE, DRAGON CLAW), SNORLAX EARTHQUAKE, BLASTOISE SKULL BASH. |
 | `saves/ethan_celadon.sav` | Celadon City streets swept (Leaf beaten, Ether, PP Up), ALAKAZAM L33 with CALM MIND; VENUSAUR L34, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L27, PIKACHU L34; ¥21807. Buildings not visited: Department Store, Game Corner (Silph Scope), Mansion (Tea), Gym (Erika). |
 | `saves/ethan_route12.sav` | Route 12's lookout (gatehouse 2F): Route 10 finished (Mark and the Max Ether need SURF), Route 12 swept down to the sleeping SNORLAX (4 fishermen, the young couple, the hidden Hyper Potion), TM27 taken; VENUSAUR L34, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L27, ALAKAZAM L32, PIKACHU L33; ¥19827. TM48 (18,36) unreachable; the wild grass is south of the Snorlax. |
 | `saves/ethan_route8.sav` | Route 8, in the west gatehouse (the Saffron guard wants TEA): Route 8 and the Underground Path's east tunnel swept (all trainers, 3 berries, 7 hidden items), GROWLITHE and VULPIX caught; VENUSAUR L33, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L26, ALAKAZAM L32, PIKACHU L33; ¥14531. Next: the tunnel's west end leads to Route 7 and Celadon. |
@@ -678,6 +679,10 @@ A rebuild moves code addresses, and a savestate (`cur.ss`, `hist/`) keeps pointe
 - **Double battles** (Victory Road's RAY & TYRA) are not handled by `fight`: press A one box at a time with a screenshot, pick FIGHT and the move by hand.
 - **Tutors and learn prompts:** pressing A through a tutor's text answers its YES/NO questions; stop at "Teach which POKéMON?" with B (the tutor keeps the offer).
 - **Check move PP before a long dungeon:** BLASTOISE's SURF ran out on Victory Road 3F.
+
+## Rare Candies and TMs
+
+`candy SLOT TARGET` uses RARE CANDYs from the open bag (cursor on RARE CANDY) on party SLOT up to level TARGET; it walks the party cursor from slot 0 every time (the cursor is remembered across uses but not after backing out). It stops on a move-learn text, but run it only up to the level before a known learnset move (`grep` the species in `src/data/pokemon/level_up_learnsets.h`) and do that level by hand: this game says "X wants to learn the move Y" and then "Should a move be deleted and replaced with Y?", and a stray A forgets the top move ("1, 2, and... Poof!"). An evolution plays out on its own (wait, don't press B). TMs are used up when taught; `save_edit.py additem ITEM QTY` adds items (TMs to the TM case).
 
 ## FLY from the TOWN MAP
 

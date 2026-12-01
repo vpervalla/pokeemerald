@@ -1,0 +1,19 @@
+#!/bin/bash
+# candy SLOT TARGET : with the BAG open on RARE CANDY (its menu closed), use candies on party SLOT until it reaches level
+# TARGET. Each round: A (the item), A (USE), the party cursor to slot 0 (Left) then SLOT times Down, A. Stops (prints PROMPT) at a move-learn or
+# evolution text, with that text on screen.
+lvl(){ st | sed -n "$(( $1 + 2 ))p" | grep -o " L[0-9]* " | tr -d ' L'; }
+while [ "$(lvl $1)" -lt "$2" ]; do
+  before=$(lvl $1)
+  g A w40 A w100 >/dev/null
+  g hL4 w15 >/dev/null
+  for k in $(seq 1 $1); do g hD4 w12 >/dev/null; done      # from slot 0, Down walks the slots in order
+  g A w120 >/dev/null
+  for i in 1 2 3 4; do
+    t=$(python3 "$(dirname "$0")/../tx.py" 2>/dev/null | head -1)
+    case "$t" in *"trying to learn"*|*"wants to learn"*|*"Should a move"*|*"Stop learning"*|*"Delete a move"*|*"evolving"*|*"What?"*) echo "PROMPT: $t"; exit 2;; esac
+    [ $i -lt 4 ] && g A w60 >/dev/null
+  done
+  echo "slot $1: $before -> $(lvl $1)"
+  [ "$(lvl $1)" = "$before" ] && { echo "no change: stopping"; exit 1; }
+done

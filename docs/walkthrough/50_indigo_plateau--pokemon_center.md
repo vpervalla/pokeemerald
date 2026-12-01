@@ -9,3 +9,6 @@
 ## Story
 
 1. Healed (talking to the nurse across the counter from (13,12)). Saved. Not yet talked to: the NPCs, the journals, the Mart; 2F not visited.
+2. **Rare Candies to L60** (your call, before the Elite Four): 43 of the 50 kept candies, 7 left. Level-up offers: BLASTOISE learned **SKULL BASH** in place of WATER GUN (L55); GENGAR's NIGHTMARE (L53) and CHARIZARD's DRAGON RAGE (L54) were declined; DRAGONAIR **evolved into DRAGONITE** at L55 and learned **WING ATTACK** in place of DRAGON RAGE. (A first try let a move-learn prompt through and GENGAR forgot a move; the Indigo save was reloaded and it was redone by hand at the move levels.)
+3. **TMs by the save editor** (`save_edit.py additem 314 1`: a second TM26, since TMs are used up here), then taught from the bag: DRAGONITE **EARTHQUAKE** (over AGILITY) and **DRAGON CLAW** (TM02, over TWISTER); SNORLAX **EARTHQUAKE** (over ROLLOUT). Saved as `saves/ethan_level60.sav`.
+4. The team: GENGAR (SHADOW BALL, DREAM EATER, HYPNOSIS, PSYCHIC), CHARIZARD (WING ATTACK, FLAMETHROWER, SLASH, SMOKESCREEN), BLASTOISE (SKULL BASH, PROTECT, SURF, RAIN DANCE), DRAGONITE (SLAM, WING ATTACK, EARTHQUAKE, DRAGON CLAW), SNORLAX (BODY SLAM, BRICK BREAK, REST, EARTHQUAKE), VENUSAUR (GROWTH, SYNTHESIS, SLEEP POWDER, RAZOR LEAF), all L60.

@@ -1,4 +1,5 @@
-"""save_edit.py MODE ... : edit the running game (cur.ss) and commit; then save in the game. Modes: nature SLOT NATURE BASESTATS, rename ..., move SLOT OLD NEW PP (replace a move, e.g. 1 325 247 15 = Shadow Punch -> Shadow Ball)."""
+"""save_edit.py MODE ... : edit the running game (cur.ss) and commit; then save in the game. Modes: nature SLOT NATURE BASESTATS, rename ..., move SLOT OLD NEW PP (replace a move, e.g. 1 325 247 15 = Shadow Punch -> Shadow Ball),
+additem ITEM QTY (add QTY of item id ITEM to its bag pocket: TMs/HMs (ids 289-346) to the TM case, else the ITEMS pocket)."""
 import sys, struct, re, random
 sys.path.insert(0, '/home/user/pokeemerald/tools/playthrough')
 from emu import Emu, S
@@ -75,3 +76,16 @@ elif mode=='move':
     cs=sum(struct.unpack('<24H',b''.join(bytes(sub[c]) for c in 'GAEM')))&0xffff
     m[0x1C:0x1E]=struct.pack('<H',cs); m[32:80]=encrypt(pid,otid,sub)
     e.send(f"poke {a:x}:{bytes(m).hex()}"); e.commit(); print('slot',slot,'move',i,old,'->',new)
+elif mode=='additem':
+    # additem ITEM QTY : SaveBlock1 bag pockets: ITEMS at +0x560 (30 slots), TMs & HMs at +0x690 (64 slots); each slot is
+    # u16 item, u16 quantity XOR the key at SaveBlock2+0xAC
+    item,qty=int(sys.argv[2]),int(sys.argv[3])
+    sb1=e.u32(S['gSaveBlock1Ptr']); sb2=e.u32(S['gSaveBlock2Ptr'])
+    key=struct.unpack('<H',e.peek(sb2+0xAC,2))[0]
+    off,n=(0x690,64) if 289<=item<=346 else (0x560,30)
+    raw=e.peek(sb1+off,n*4); slots=[struct.unpack('<HH',raw[i*4:i*4+4]) for i in range(n)]
+    i=next((i for i,(it,_) in enumerate(slots) if it==item),None)
+    if i is None: i=next(i for i,(it,_) in enumerate(slots) if it==0)
+    have=(slots[i][1]^key) if slots[i][0]==item else 0
+    e.send(f"poke {sb1+off+i*4:x}:"+struct.pack('<HH',item,(have+qty)^key).hex()); e.commit()
+    print('item',item,'slot',i,have,'->',have+qty)

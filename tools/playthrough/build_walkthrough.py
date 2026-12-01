@@ -24,10 +24,10 @@ WT = os.path.join(ROOT, "docs", "walkthrough")
 PAGES = []
 STATUS = {
     "where": "Indigo Plateau, Pokémon Center (the League entrance)",
-    "party": "Gengar L51, Blastoise L52, Dragonair L52, Charizard L53, Venusaur L53, Snorlax L56",
+    "party": "Gengar, Charizard, Blastoise, Dragonite, Snorlax, Venusaur, all L60",
     "badges": "8",
     "time": "≈240h",
-    "save": "Indigo Plateau Center (ethan_indigo_plateau)",
+    "save": "Indigo Plateau Center (ethan_level60)",
 }
 
 TYPE_COL = {"Normal": "#9aa0a8", "Fire": "#e0642e", "Water": "#4f8fdf", "Electric": "#d9a21b", "Grass": "#5aa04a", "Ice": "#5fb8c4",
