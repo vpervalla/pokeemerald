@@ -1,78 +1,78 @@
 {
  "mons": [
   {
-   "species": "gengar",
-   "name": "Gengar",
-   "lv": 62,
-   "exp": 234863,
+   "species": "dragonite",
+   "name": "Dragonite",
+   "lv": 60,
+   "exp": 279558,
    "types": [
-    "Ghost",
-    "Poison"
+    "Dragon",
+    "Flying"
    ],
-   "nature": "Modest (+Sp. Atk, −Attack)",
-   "ability": "Levitate",
-   "met": "Pokémon Tower 5F, wild GASTLY L15 (Modest), renamed DR VENKMAN; HAUNTER at L25 by solo battles, GENGAR by the Lavender Center double exchange",
-   "role": "The Ghost/Poison special attacker (Modest): SHADOW BALL, THUNDERBOLT (TM), PSYCHIC, HYPNOSIS; holds the EXP. SHARE.",
+   "nature": "Adamant (+Attack, −Sp. Atk)",
+   "ability": "Inner Focus",
+   "met": "Kanto Safari Zone (Center pond, SUPER ROD), wild DRATINI L21 on the fifth try; nature edited to Adamant at your request; DRAGONAIR at L30, DRAGONITE at L55 (RARE CANDY, at your request)",
+   "role": "The physical Dragon (Adamant): EARTHQUAKE and DRAGON CLAW from TMs, WING ATTACK, THUNDERPUNCH (set by the save editor; its tutor is in Hoenn).",
    "stats": [
     [
      "HP",
-     167,
+     188,
      0
     ],
     [
      "Attack",
-     100,
-     -1
+     205,
+     1
     ],
     [
      "Defense",
-     108,
+     141,
      0
     ],
     [
      "Sp. Atk",
-     206,
-     1
+     130,
+     -1
     ],
     [
      "Sp. Def",
-     102,
+     142,
      0
     ],
     [
      "Speed",
-     165,
+     134,
      0
     ]
    ],
    "moves": [
     [
-     "Shadow Ball",
-     "Ghost",
-     "80",
-     "100%",
-     "11/15"
-    ],
-    [
-     "Thunderbolt",
+     "Thunderpunch",
      "Electric",
-     "95",
+     "75",
      "100%",
-     "8/15"
+     "12/15"
     ],
     [
-     "Hypnosis",
-     "Psychic",
-     "—",
-     "60%",
-     "20/20"
+     "Wing Attack",
+     "Flying",
+     "60",
+     "100%",
+     "31/35"
     ],
     [
-     "Psychic",
-     "Psychic",
-     "90",
+     "Earthquake",
+     "Ground",
+     "100",
      "100%",
      "8/10"
+    ],
+    [
+     "Dragon Claw",
+     "Dragon",
+     "80",
+     "100%",
+     "10/15"
     ]
    ]
   },
@@ -228,78 +228,78 @@
    ]
   },
   {
-   "species": "dragonite",
-   "name": "Dragonite",
-   "lv": 60,
-   "exp": 273955,
+   "species": "gengar",
+   "name": "Gengar",
+   "lv": 62,
+   "exp": 240466,
    "types": [
-    "Dragon",
-    "Flying"
+    "Ghost",
+    "Poison"
    ],
-   "nature": "Adamant (+Attack, −Sp. Atk)",
-   "ability": "Inner Focus",
-   "met": "Kanto Safari Zone (Center pond, SUPER ROD), wild DRATINI L21 on the fifth try; nature edited to Adamant at your request; DRAGONAIR at L30, DRAGONITE at L55 (RARE CANDY, at your request)",
-   "role": "The physical Dragon (Adamant): EARTHQUAKE and DRAGON CLAW from TMs, WING ATTACK, THUNDERPUNCH (set by the save editor; its tutor is in Hoenn).",
+   "nature": "Modest (+Sp. Atk, −Attack)",
+   "ability": "Levitate",
+   "met": "Pokémon Tower 5F, wild GASTLY L15 (Modest), renamed DR VENKMAN; HAUNTER at L25 by solo battles, GENGAR by the Lavender Center double exchange",
+   "role": "The Ghost/Poison special attacker (Modest): SHADOW BALL, THUNDERBOLT (TM), PSYCHIC, HYPNOSIS; holds the EXP. SHARE.",
    "stats": [
     [
      "HP",
-     188,
+     167,
      0
     ],
     [
      "Attack",
-     205,
-     1
+     100,
+     -1
     ],
     [
      "Defense",
-     141,
+     108,
      0
     ],
     [
      "Sp. Atk",
-     130,
-     -1
+     206,
+     1
     ],
     [
      "Sp. Def",
-     142,
+     102,
      0
     ],
     [
      "Speed",
-     134,
+     165,
      0
     ]
    ],
    "moves": [
     [
-     "Thunderpunch",
-     "Electric",
-     "75",
-     "100%",
-     "15/15"
-    ],
-    [
-     "Wing Attack",
-     "Flying",
-     "60",
-     "100%",
-     "31/35"
-    ],
-    [
-     "Earthquake",
-     "Ground",
-     "100",
-     "100%",
-     "8/10"
-    ],
-    [
-     "Dragon Claw",
-     "Dragon",
+     "Shadow Ball",
+     "Ghost",
      "80",
      "100%",
-     "15/15"
+     "11/15"
+    ],
+    [
+     "Thunderbolt",
+     "Electric",
+     "95",
+     "100%",
+     "8/15"
+    ],
+    [
+     "Hypnosis",
+     "Psychic",
+     "—",
+     "60%",
+     "20/20"
+    ],
+    [
+     "Psychic",
+     "Psychic",
+     "90",
+     "100%",
+     "8/10"
     ]
    ]
   },

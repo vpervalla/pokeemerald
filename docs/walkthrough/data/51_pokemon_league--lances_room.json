@@ -1,0 +1,75 @@
+{
+ "trainers": [
+  {
+   "name": "Elite Four Lance",
+   "hint": "Prize ¥6000. <b>Beaten.</b>",
+   "team": [
+    [
+     "gyarados",
+     56,
+     "Hyper Beam, Dragon Rage, Twister, Bite"
+    ],
+    [
+     "dragonair",
+     54,
+     "Hyper Beam, Safeguard, Dragon Rage, Outrage"
+    ],
+    [
+     "dragonair",
+     54,
+     "Hyper Beam, Safeguard, Thunder Wave, Outrage"
+    ],
+    [
+     "aerodactyl",
+     58,
+     "Hyper Beam, Ancient Power, Wing Attack, Scary Face"
+    ],
+    [
+     "dragonite",
+     60,
+     "Hyper Beam, Safeguard, Outrage, Wing Attack"
+    ]
+   ]
+  },
+  {
+   "name": "Elite Four Lance",
+   "hint": "Prize ¥7500. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "gyarados",
+     73,
+     "Hyper Beam, Dragon Dance, Earthquake, Thunder Wave"
+    ],
+    [
+     "dragonite",
+     73,
+     "Hyper Beam, Earthquake, Dragon Claw, Flamethrower"
+    ],
+    [
+     "kingdra",
+     73,
+     "Hyper Beam, Dragon Dance, Surf, Ice Beam"
+    ],
+    [
+     "aerodactyl",
+     74,
+     "Hyper Beam, Ancient Power, Aerial Ace, Earthquake"
+    ],
+    [
+     "dragonite",
+     75,
+     "Hyper Beam, Outrage, Thunderbolt, Ice Beam"
+    ]
+   ]
+  }
+ ],
+ "items": [],
+ "wild": [],
+ "sub": "Dragonite alone",
+ "title": "Lance's room",
+ "tab": "Lance",
+ "map": {
+  "name": "PokemonLeague_LancesRoom",
+  "markers": []
+ }
+}
