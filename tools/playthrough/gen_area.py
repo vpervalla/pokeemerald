@@ -142,6 +142,7 @@ AREAS = {
     "51_pokemon_league--brunos_room": ["PokemonLeague_BrunosRoom"],
     "51_pokemon_league--agathas_room": ["PokemonLeague_AgathasRoom"],
     "51_pokemon_league--lances_room": ["PokemonLeague_LancesRoom"],
+    "51_pokemon_league--champions_room": ["PokemonLeague_ChampionsRoom"],
 }
 
 

@@ -23,8 +23,8 @@ WT = os.path.join(ROOT, "docs", "walkthrough")
 
 PAGES = []
 STATUS = {
-    "where": "Pokémon League, Lance's room (the Elite Four beaten)",
-    "party": "Dragonite, Charizard, Blastoise, Gengar L62, Snorlax, Venusaur (L60)",
+    "where": "Pokémon League, Champion's room (battle with Blue in progress)",
+    "party": "Gengar L62, Charizard, Blastoise, Dragonite, Snorlax, Venusaur (L60)",
     "badges": "8",
     "time": "≈240h",
     "save": "Lance's room (ethan_lance)",

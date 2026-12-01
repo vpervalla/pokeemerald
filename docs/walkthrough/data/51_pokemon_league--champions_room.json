@@ -1,0 +1,229 @@
+{
+ "trainers": [
+  {
+   "name": "Champion Terry",
+   "hint": "Prize ¥12600. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "pidgeot",
+     59,
+     "Aerial Ace, Feather Dance, Sand Attack, Whirlwind"
+    ],
+    [
+     "alakazam",
+     57,
+     "Psychic, Future Sight, Recover, Reflect"
+    ],
+    [
+     "rhydon",
+     59,
+     "Take Down, Earthquake, Rock Tomb, Scary Face"
+    ],
+    [
+     "gyarados",
+     59,
+     "Hydro Pump, Dragon Rage, Bite, Thrash"
+    ],
+    [
+     "arcanine",
+     61,
+     "Extreme Speed, Flamethrower, Roar, Bite"
+    ],
+    [
+     "venusaur",
+     63,
+     "Solar Beam, Synthesis, Sunny Day, Growth"
+    ]
+   ]
+  },
+  {
+   "name": "Champion Terry",
+   "hint": "Prize ¥12600. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "pidgeot",
+     59,
+     "Aerial Ace, Feather Dance, Sand Attack, Whirlwind"
+    ],
+    [
+     "alakazam",
+     57,
+     "Psychic, Future Sight, Recover, Reflect"
+    ],
+    [
+     "rhydon",
+     59,
+     "Take Down, Earthquake, Rock Tomb, Scary Face"
+    ],
+    [
+     "exeggutor",
+     59,
+     "Giga Drain, Egg Bomb, Sleep Powder, Light Screen"
+    ],
+    [
+     "gyarados",
+     61,
+     "Hydro Pump, Dragon Rage, Bite, Thrash"
+    ],
+    [
+     "charizard",
+     63,
+     "Fire Blast, Aerial Ace, Slash, Fire Spin"
+    ]
+   ]
+  },
+  {
+   "name": "Champion Terry",
+   "hint": "Prize ¥12600. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "pidgeot",
+     59,
+     "Aerial Ace, Feather Dance, Sand Attack, Whirlwind"
+    ],
+    [
+     "alakazam",
+     57,
+     "Psychic, Future Sight, Recover, Reflect"
+    ],
+    [
+     "rhydon",
+     59,
+     "Take Down, Earthquake, Rock Tomb, Scary Face"
+    ],
+    [
+     "arcanine",
+     59,
+     "Extreme Speed, Flamethrower, Roar, Bite"
+    ],
+    [
+     "exeggutor",
+     61,
+     "Giga Drain, Egg Bomb, Sleep Powder, Light Screen"
+    ],
+    [
+     "blastoise",
+     63,
+     "Hydro Pump, Rain Dance, Skull Bash, Bite"
+    ]
+   ]
+  },
+  {
+   "name": "Champion Terry",
+   "hint": "Prize ¥15600. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "heracross",
+     75,
+     "Megahorn, Earthquake, Counter, Rock Tomb"
+    ],
+    [
+     "alakazam",
+     76,
+     "Psychic, Shadow Ball, Calm Mind, Reflect"
+    ],
+    [
+     "tyranitar",
+     76,
+     "Crunch, Earthquake, Thunderbolt, Aerial Ace"
+    ],
+    [
+     "gyarados",
+     76,
+     "Hydro Pump, Dragon Dance, Earthquake, Hyper Beam"
+    ],
+    [
+     "arcanine",
+     77,
+     "Extreme Speed, Overheat, Aerial Ace, Iron Tail"
+    ],
+    [
+     "venusaur",
+     78,
+     "Solar Beam, Sludge Bomb, Earthquake, Sunny Day"
+    ]
+   ]
+  },
+  {
+   "name": "Champion Terry",
+   "hint": "Prize ¥15600. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "heracross",
+     75,
+     "Megahorn, Earthquake, Counter, Rock Tomb"
+    ],
+    [
+     "alakazam",
+     76,
+     "Psychic, Shadow Ball, Calm Mind, Reflect"
+    ],
+    [
+     "tyranitar",
+     76,
+     "Crunch, Earthquake, Thunderbolt, Aerial Ace"
+    ],
+    [
+     "exeggutor",
+     76,
+     "Giga Drain, Psychic, Sleep Powder, Light Screen"
+    ],
+    [
+     "gyarados",
+     77,
+     "Hydro Pump, Dragon Dance, Earthquake, Hyper Beam"
+    ],
+    [
+     "charizard",
+     78,
+     "Fire Blast, Dragon Claw, Aerial Ace, Earthquake"
+    ]
+   ]
+  },
+  {
+   "name": "Champion Terry",
+   "hint": "Prize ¥15600. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "heracross",
+     75,
+     "Megahorn, Earthquake, Counter, Rock Tomb"
+    ],
+    [
+     "alakazam",
+     76,
+     "Psychic, Shadow Ball, Calm Mind, Reflect"
+    ],
+    [
+     "tyranitar",
+     76,
+     "Crunch, Earthquake, Thunderbolt, Aerial Ace"
+    ],
+    [
+     "arcanine",
+     76,
+     "Extreme Speed, Overheat, Aerial Ace, Iron Tail"
+    ],
+    [
+     "exeggutor",
+     77,
+     "Giga Drain, Psychic, Sleep Powder, Light Screen"
+    ],
+    [
+     "blastoise",
+     78,
+     "Hydro Pump, Ice Beam, Earthquake, Rain Dance"
+    ]
+   ]
+  }
+ ],
+ "items": [],
+ "wild": [],
+ "sub": "Blue",
+ "title": "Champion's room",
+ "tab": "Champion",
+ "map": {
+  "name": "PokemonLeague_ChampionsRoom",
+  "markers": []
+ }
+}
