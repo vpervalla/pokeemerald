@@ -23,11 +23,11 @@ WT = os.path.join(ROOT, "docs", "walkthrough")
 
 PAGES = []
 STATUS = {
-    "where": "Indigo Plateau, Pokémon Center (the League entrance)",
+    "where": "Pokémon League, Lorelei's room (Lorelei beaten)",
     "party": "Gengar, Charizard, Blastoise, Dragonite, Snorlax, Venusaur, all L60",
     "badges": "8",
     "time": "≈240h",
-    "save": "Indigo Plateau Center (ethan_elite_four_ready)",
+    "save": "Lorelei's room (ethan_lorelei)",
 }
 
 TYPE_COL = {"Normal": "#9aa0a8", "Fire": "#e0642e", "Water": "#4f8fdf", "Electric": "#d9a21b", "Grass": "#5aa04a", "Ice": "#5fb8c4",

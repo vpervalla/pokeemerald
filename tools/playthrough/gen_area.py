@@ -138,6 +138,7 @@ AREAS = {
     "49_victory_road": ["KantoVictoryRoad_1F", "VictoryRoad_2F", "VictoryRoad_3F"],
     "50_indigo_plateau": ["IndigoPlateau_Exterior"],
     "50_indigo_plateau--pokemon_center": ["IndigoPlateau_PokemonCenter_1F"],
+    "51_pokemon_league--loreleis_room": ["PokemonLeague_LoreleisRoom"],
 }
 
 

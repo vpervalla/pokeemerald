@@ -1,0 +1,80 @@
+{
+ "trainers": [
+  {
+   "name": "Elite Four Lorelei",
+   "hint": "Prize ¥5400. <b>Beaten.</b>",
+   "team": [
+    [
+     "dewgong",
+     52,
+     "Ice Beam, Surf, Hail, Safeguard"
+    ],
+    [
+     "cloyster",
+     51,
+     "Spikes, Protect, Hail, Dive"
+    ],
+    [
+     "slowbro",
+     52,
+     "Ice Beam, Surf, Amnesia, Yawn"
+    ],
+    [
+     "jynx",
+     54,
+     "Ice Punch, Double Slap, Lovely Kiss, Attract"
+    ],
+    [
+     "lapras",
+     54,
+     "Confuse Ray, Ice Beam, Surf, Body Slam"
+    ]
+   ]
+  },
+  {
+   "name": "Elite Four Lorelei",
+   "hint": "Prize ¥7200. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "dewgong",
+     70,
+     "Ice Beam, Surf, Signal Beam, Double Team"
+    ],
+    [
+     "cloyster",
+     70,
+     "Ice Beam, Surf, Supersonic, Rain Dance"
+    ],
+    [
+     "piloswine",
+     70,
+     "Blizzard, Earthquake, Double Edge, Rock Slide"
+    ],
+    [
+     "jynx",
+     71,
+     "Ice Beam, Psychic, Lovely Kiss, Attract"
+    ],
+    [
+     "lapras",
+     71,
+     "Ice Beam, Surf, Psychic, Thunder"
+    ],
+    [
+     "slowbro",
+     72,
+     "Surf, Psychic, Ice Beam, Calm Mind"
+    ]
+   ]
+  }
+ ],
+ "items": [],
+ "wild": [],
+ "sub": "Gengar alone",
+ "title": "Lorelei's room",
+ "tab": "Lorelei",
+ "map": {
+  "name": "PokemonLeague_LoreleisRoom",
+  "markers": []
+ }
+}
