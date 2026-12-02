@@ -1,0 +1,20 @@
+#!/bin/bash
+# svisit X Y : like visit, but the walk may SURF (sgoto to the tile next to (X,Y) on the planner's surf-aware route), then
+# face (X,Y), A, and fight a trainer battle that starts (AUTOLEAD=0 SWITCH=auto TYPES=1).
+D=$(dirname "$0")
+read mp x y < <(st | head -1 | sed -n 's/^map \([A-Za-z0-9_]*\) ([0-9.]*) pos (\([0-9]*\),\([0-9]*\)).*/\1 \2 \3/p')
+end=$(PATH_SURF=1 pathf "$mp" "$x" "$y" "$1" "$2" --adj 2>&1 | tail -1 | sed -n 's/.*end (\([0-9]*\), \([0-9]*\)).*/\1 \2/p')
+[ -z "$end" ] && { echo "no surf path to next to ($1,$2)"; exit 1; }
+read ex ey <<< "$end"; sgoto "$ex" "$ey" | tail -1
+fightit(){ for i in 1 2 3 4 5; do inbattle | grep -q battle && break; g A w60 >/dev/null; done
+  inbattle | grep -q battle && AUTOLEAD=0 SWITCH=auto TYPES=1 fight 0 60 | tail -1 | cut -c1-160
+  for i in 1 2 3; do g A w40 B w40 >/dev/null; done; }
+inbattle | grep -q battle && fightit
+read x y < <(st | head -1 | sed -n 's/.*pos (\([0-9]*\),\([0-9]*\)).*/\1 \2/p')
+if [ "$1" -gt "$x" ]; then d=R; elif [ "$1" -lt "$x" ]; then d=L; elif [ "$2" -gt "$y" ]; then d=D; else d=U; fi
+g h${d}3 w6 A w60 >/dev/null
+python3 "$D/../tx.py" 2>/dev/null | head -1 | cut -c1-120
+inbattle | grep -q battle && fightit
+g A w60 >/dev/null; inbattle | grep -q battle && fightit
+for i in 1 2 3; do g B w30 >/dev/null; done
+st | head -1
