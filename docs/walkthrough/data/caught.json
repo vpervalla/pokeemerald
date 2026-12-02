@@ -1,14 +1,14 @@
 {
  "mons": [
   {
-   "species": "dragonite",
-   "id": 149,
-   "nick": "DRAGONITE",
-   "metloc": 136,
-   "mapsec": "MAPSEC_KANTO_SAFARI_ZONE",
-   "metlevel": 21,
-   "exp": 279558,
-   "level": 60,
+   "species": "gengar",
+   "id": 94,
+   "nick": "GENGAR",
+   "metloc": 140,
+   "mapsec": "MAPSEC_POKEMON_TOWER",
+   "metlevel": 15,
+   "exp": 250343,
+   "level": 63,
    "where": "party"
   },
   {
@@ -18,7 +18,7 @@
    "metloc": 127,
    "mapsec": "MAPSEC_MT_MOON",
    "metlevel": 10,
-   "exp": 211060,
+   "exp": 212459,
    "level": 60,
    "where": "party"
   },
@@ -29,19 +29,19 @@
    "metloc": 91,
    "mapsec": "MAPSEC_CERULEAN_CITY",
    "metlevel": 12,
-   "exp": 211060,
+   "exp": 212394,
    "level": 60,
    "where": "party"
   },
   {
-   "species": "gengar",
-   "id": 94,
-   "nick": "GENGAR",
-   "metloc": 140,
-   "mapsec": "MAPSEC_POKEMON_TOWER",
-   "metlevel": 15,
-   "exp": 240466,
-   "level": 62,
+   "species": "dragonite",
+   "id": 149,
+   "nick": "DRAGONITE",
+   "metloc": 136,
+   "mapsec": "MAPSEC_KANTO_SAFARI_ZONE",
+   "metlevel": 21,
+   "exp": 280873,
+   "level": 60,
    "where": "party"
   },
   {
@@ -62,7 +62,7 @@
    "metloc": 93,
    "mapsec": "MAPSEC_VERMILION_CITY",
    "metlevel": 20,
-   "exp": 211060,
+   "exp": 212440,
    "level": 60,
    "where": "party"
   },

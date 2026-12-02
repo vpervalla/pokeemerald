@@ -548,6 +548,7 @@ The repo's `.gitignore` has `*.sa*`, so commit saves with `git add -f`.
 | `saves/ethan_bruno.sav` | Bruno's room after beating him (DRAGONITE alone, WING ATTACK/EARTHQUAKE); 20 HYPER POTIONs added by the save editor (19 left). Next: Agatha. |
 | `saves/ethan_agatha.sav` | Agatha's room after beating her (GENGAR alone, PSYCHIC, no damage; GENGAR L62). Next: Lance. |
 | `saves/ethan_lance.sav` | Lance's room after beating him (DRAGONITE alone: THUNDERPUNCH on GYARADOS and AERODACTYL, DRAGON CLAW on the dragons). The Elite Four done. Next: the Champion. |
+| `saves/ethan_hall_of_fame.sav` | **Hall of Fame**: Champion BLUE beaten (your calls turn by turn; no faint), the game's own save at the Hall of Fame. Loads after the credits. |
 | `saves/ethan_celadon.sav` | Celadon City streets swept (Leaf beaten, Ether, PP Up), ALAKAZAM L33 with CALM MIND; VENUSAUR L34, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L27, PIKACHU L34; ¥21807. Buildings not visited: Department Store, Game Corner (Silph Scope), Mansion (Tea), Gym (Erika). |
 | `saves/ethan_route12.sav` | Route 12's lookout (gatehouse 2F): Route 10 finished (Mark and the Max Ether need SURF), Route 12 swept down to the sleeping SNORLAX (4 fishermen, the young couple, the hidden Hyper Potion), TM27 taken; VENUSAUR L34, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L27, ALAKAZAM L32, PIKACHU L33; ¥19827. TM48 (18,36) unreachable; the wild grass is south of the Snorlax. |
 | `saves/ethan_route8.sav` | Route 8, in the west gatehouse (the Saffron guard wants TEA): Route 8 and the Underground Path's east tunnel swept (all trainers, 3 berries, 7 hidden items), GROWLITHE and VULPIX caught; VENUSAUR L33, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L26, ALAKAZAM L32, PIKACHU L33; ¥14531. Next: the tunnel's west end leads to Route 7 and Celadon. |
@@ -688,6 +689,7 @@ A rebuild moves code addresses, and a savestate (`cur.ss`, `hist/`) keeps pointe
 - **Double battles** (Victory Road's RAY & TYRA) are not handled by `fight`: press A one box at a time with a screenshot, pick FIGHT and the move by hand.
 - **Saving after a shop:** a B too few leaves the Mart list open and START does nothing: check the screen shows the overworld before `startmenu 4`, and check `game.sav`'s time after saving.
 - **Tutors and learn prompts:** pressing A through a tutor's text answers its YES/NO questions; stop at "Teach which POKéMON?" with B (the tutor keeps the offer).
+- **Turn-by-turn battles:** pick each action from a screenshot of the action menu (FIGHT/BAG/POKéMON/RUN): a press sent before the menu is on screen is lost or lands in the next box, and one stray A chose SHADOW BALL against a Normal type. Blue's AI heals with FULL RESTOREs and switches out a weak POKéMON (Arcanine came back later).
 - **`fight`'s log** lists a move only when it is super effective or resisted, and merges repeats: count PP (`st`) to know what was used.
 - **Check move PP before a long dungeon:** BLASTOISE's SURF ran out on Victory Road 3F.
 
