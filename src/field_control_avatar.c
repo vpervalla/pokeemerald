@@ -768,11 +768,41 @@ static bool8 CheckStandardWildEncounter(u16 metatileBehavior)
     return FALSE;
 }
 
+// A doormat several tiles wide (FireRed's houses, the Game Corner, the Rocket Hideout elevator) has a warp event
+// on every tile, but only one of its metatiles is an arrow warp, so the other tiles' warps could never fire.
+// Treat a warp-event tile as part of the mat when, walking along the mat (across the arrow's direction) over
+// tiles that all have warp events, an arrow warp for this direction is found.
+static bool8 IsPartOfArrowWarpDoormat(struct MapPosition *position, u8 direction)
+{
+    s32 side, k, dx, dy;
+    struct MapPosition pos;
+
+    if (direction == DIR_NORTH || direction == DIR_SOUTH)
+        dx = 1, dy = 0;
+    else
+        dx = 0, dy = 1;
+    for (side = -1; side <= 1; side += 2)
+    {
+        for (k = 1; k <= 3; k++)
+        {
+            pos.x = position->x + side * k * dx;
+            pos.y = position->y + side * k * dy;
+            pos.elevation = position->elevation;
+            if (GetWarpEventAtMapPosition(&gMapHeader, &pos) == WARP_ID_NONE)
+                break;
+            if (IsArrowWarpMetatileBehavior(MapGridGetMetatileBehaviorAt(pos.x, pos.y), direction) == TRUE)
+                return TRUE;
+        }
+    }
+    return FALSE;
+}
+
 static bool8 TryArrowWarp(struct MapPosition *position, u16 metatileBehavior, u8 direction)
 {
     s8 warpEventId = GetWarpEventAtMapPosition(&gMapHeader, position);
 
-    if (IsArrowWarpMetatileBehavior(metatileBehavior, direction) == TRUE && warpEventId != WARP_ID_NONE)
+    if (warpEventId != WARP_ID_NONE
+     && (IsArrowWarpMetatileBehavior(metatileBehavior, direction) == TRUE || IsPartOfArrowWarpDoormat(position, direction)))
     {
         StoreInitialPlayerAvatarState();
         SetupWarp(&gMapHeader, warpEventId, position);

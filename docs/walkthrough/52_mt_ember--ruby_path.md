@@ -13,4 +13,4 @@
 
 1. Down to B5F; **SLUGMA caught** on the way (B1F), and a **GRAVELER** from a smashed rock.
 2. **The RUBY.** ![Ruby](img/52_ruby.png) The braille read. ![Braille](img/52_braille.png)
-3. ESCAPE ROPE to the door. The TOWN MAP's FLY does nothing on the Sevii page (the cursor on ONE ISLAND shows no name; bug 13), so back on foot and by SURF down Kindle Road.
+3. ESCAPE ROPE to the door. The TOWN MAP seemed to give no FLY on the Sevii page (bug 13; later found to be the cursor skipping ONE ISLAND, two cells per held press), so back on foot and by SURF down Kindle Road.

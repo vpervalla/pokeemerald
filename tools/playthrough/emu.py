@@ -50,6 +50,8 @@ class Emu:
     def fix_pos(self):
         """Copy the object's tile into the save-block position when a spinner slide left them apart."""
         import struct
+        if os.environ.get("NOFIX"):
+            return False
         ox, oy = self.obj_pos()
         sb = self.u32(S["gSaveBlock1Ptr"])
         if struct.unpack("<hh", self.peek(sb, 4)) != (ox, oy):

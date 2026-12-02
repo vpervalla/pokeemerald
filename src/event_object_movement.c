@@ -6862,9 +6862,8 @@ bool8 MovementAction_Spin_Step0(struct ObjectEvent *objectEvent, struct Sprite *
     case MOVEMENT_ACTION_SPIN_RIGHT: direction = DIR_EAST;  break;
     default:                         direction = DIR_SOUTH; break;
     }
-    InitNpcForMovement(objectEvent, sprite, direction, MOVE_SPEED_FAST_1);
+    InitNpcForMovement(objectEvent, sprite, direction, MOVE_SPEED_FAST_1); // sets sActionFuncId to 1 (Step1)
     SetSpinFacing(sprite);
-    sprite->sActionFuncId++;
     return MovementAction_Spin_Step1(objectEvent, sprite);
 }
 

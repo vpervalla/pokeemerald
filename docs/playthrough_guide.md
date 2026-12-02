@@ -704,13 +704,17 @@ A rebuild moves code addresses, and a savestate (`cur.ss`, `hist/`) keeps pointe
 
 `candy SLOT TARGET` uses RARE CANDYs from the open bag (cursor on RARE CANDY) on party SLOT up to level TARGET; it walks the party cursor from slot 0 every time (the cursor is remembered across uses but not after backing out). It stops on a move-learn text, but run it only up to the level before a known learnset move (`grep` the species in `src/data/pokemon/level_up_learnsets.h`) and do that level by hand: this game says "X wants to learn the move Y" and then "Should a move be deleted and replaced with Y?", and a stray A forgets the top move ("1, 2, and... Poof!"). An evolution plays out on its own (wait, don't press B). TMs are used up when taught; `save_edit.py additem ITEM QTY` adds items (TMs to the TM case).
 
+## ROM fixes of 2026-12-02 (bugs 1-3)
+
+Doormats: every tile of a FireRed doormat now leaves (Pallet house (5,8), Game Corner, hideout elevator). Spinners: the Rocket Hideout's spin steps run at their real speed and the camera follows, so `fix_pos` no longer has anything to correct (kept as a guard; `NOFIX=1` turns it off). Savestates made before the rebuild don't load on the new ROM: reload from a `.sav` with `setup.sh`.
+
 ## Rock Smash routes: `rswalk`
 
 `rswalk "TOKENS"` walks a route like `bwalk`; a step blocked by a ROCK SMASH rock (or a boulder before STRENGTH is on) gets face + A + YES and is tried again. Plan with `GONE="<rock tiles>" REACH=X,Y boulder_plan.py MAP PX PY` so the planner walks through the rocks. Used for Mt. Ember's Ruby Path. A trainer who walks up to you stays where he stopped and can block a one-tile corridor until the map is left (Ranger LOGAN on Mt. Ember).
 
 ## FLY from the TOWN MAP
 
-Since kanto-hoenn d26e26329 (plus the include fix, bug 6): START > BAG > KEY ITEMS > TOWN MAP > USE, move to a visited town and press A to fly there, if FLY could be used from the HM (the badge, a POKéMON that knows FLY or HM02 in the bag, an outdoor map). A on a route, an unvisited town, or anywhere indoors does nothing. With a borrowed POKéMON the field shows "A wild PIDGEOT appeared! ... used FLY!" first (two A presses), then the flight. Quicker than scrolling the TM case for HM02.
+Since kanto-hoenn d26e26329 (plus the include fix, bug 6): START > BAG > KEY ITEMS > TOWN MAP > USE, move to a visited town and press A to fly there, if FLY could be used from the HM (the badge, a POKéMON that knows FLY or HM02 in the bag, an outdoor map). A on a route, an unvisited town, or anywhere indoors does nothing. With a borrowed POKéMON the field shows "A wild PIDGEOT appeared! ... used FLY!" first (two A presses), then the flight. Quicker than scrolling the TM case for HM02. Move the cursor with short presses (`hU6` moves it two cells, which skips one-cell islands like ONE ISLAND) and check the name box before A; L/R switch between the Kanto and Sevii pages.
 
 ## Training one Pokémon: `TYPES=move`
 

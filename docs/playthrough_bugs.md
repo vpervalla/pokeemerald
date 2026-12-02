@@ -5,15 +5,15 @@ Found while playing the build headless (see `playthrough_guide.md`, "Goal"). One
 
 | # | Where (map, x,y) | Kind | Summary | Status |
 | --- | --- | --- | --- | --- |
-| 1 | PalletTown_PlayersHouse_1F (5,8) | Missing interaction | The right tile of the exit does not leave the house | open |
-| 2 | CeladonCity_GameCorner (10,13), (11,13); RocketHideout_Elevator (1,5) | Dead warp tiles | Two of the Game Corner's three exit tiles and one of the elevator's two leave nothing (same cause as #1) | open |
-| 3 | RocketHideout_B2F, B3F (spinner mazes) | Camera/position desync | After a spinner slide the save-block position (camera) stays behind the player; walls and map edges then block moves that the map allows | open |
+| 1 | PalletTown_PlayersHouse_1F (5,8) | Missing interaction | The right tile of the exit does not leave the house | **fixed** (a warp tile beside an arrow-warp doormat counts as part of it; tested) |
+| 2 | CeladonCity_GameCorner (10,13), (11,13); RocketHideout_Elevator (1,5) | Dead warp tiles | Two of the Game Corner's three exit tiles and one of the elevator's two leave nothing (same cause as #1) | **fixed** (same change as #1; tested: Game Corner (10,13), (11,13), elevator (1,5)) |
+| 3 | RocketHideout_B2F, B3F (spinner mazes) | Camera/position desync | After a spinner slide the save-block position (camera) stays behind the player; walls and map edges then block moves that the map allows | **fixed** (the spin step ended after one frame; tested on B2F without the tools' re-sync) |
 | 4 | SafariZone_Center (Kanto Safari Zone), START > RETIRE | Wrong destination | Retiring, running out of SAFARI BALLs or of steps in the Kanto Safari Zone warps to Route 121's Hoenn Safari entrance, with no way back until a later badge (FLY) | **fixed** (commit f2a9d4e0d, merged; timeout verified: back to the Fuchsia entrance) |
 | 5 | FuchsiaCity_WardensHouse (11,6) and every Kanto boulder | Strength can't push | The boulder push check (`src/field_player_avatar.c:850`, also `src/fldeff_strength.c:20`) only accepts `OBJ_EVENT_GFX_PUSHABLE_BOULDER`; Kanto boulders use `OBJ_EVENT_GFX_KANTO_PUSHABLE_BOULDER`, so STRENGTH activates but they never move | **fixed** (both checks accept the Kanto boulder; tested in the Warden's house) |
 | 6 | Build (`src/region_map.c`), kanto-hoenn commit d26e26329 | Doesn't compile | "Allow using Fly from the Town Map" uses `FIELD_MOVE_FLY` without including `constants/party_menu.h`: `make modern` stops with "'FIELD_MOVE_FLY' undeclared" | **fixed** (include added; Town Map Fly tested) |
 | 7 | TwoIsland (28,4), the market clerk | Empty shop lists | All four item lists of the Two Island shop (`TwoIsland_Items_ShopInitial`, `..._ShopExpanded1..3` in `data/maps/TwoIsland/scripts.inc`) are placeholders (`release` / `end`), so the POKé MART shows "????????" items at ¥0 and offers to sell one | **fixed** (lists restored from pokefirered; tested: GREAT BALL ¥600, FRESH WATER ¥200) |
 | 8 | TwoIsland_CapeBrink (16,28) and FireRed's other "underfoot" hidden items | Unfindable hidden item | FireRed marks 6 hidden items `underfoot` (found by pressing A while standing on them); the Emerald map format and `field_control_avatar.c` only check the faced tile, so Cape Brink's PP MAX, on a one-tile strip between water and rock, couldn't be picked up | **fixed** (A with nothing in front checks the player's own tile; tested: the PP MAX) |
-| 13 | TOWN MAP (Sevii page), FLY from Mt. Ember | Can't fly in the Sevii Islands | On the Sevii 1-2-3 page the ONE ISLAND fly icon is drawn, but the cursor on and around it shows no name and A does nothing; KINDLE ROAD and MT. EMBER show their names | open |
+| 13 | TOWN MAP (Sevii page), FLY from Mt. Ember | Can't fly in the Sevii Islands | On the Sevii 1-2-3 page the ONE ISLAND fly icon is drawn, but the cursor on and around it shows no name and A does nothing; KINDLE ROAD and MT. EMBER show their names | not a bug (a 6-frame hold moves the cursor two cells; FLY from the TOWN MAP to ONE ISLAND tested) |
 
 ## Details
 
@@ -24,6 +24,8 @@ Found while playing the build headless (see `playthrough_guide.md`, "Goal"). One
 - **Expected:** both tiles of the doorway leave the house.
 - **Workaround:** use (4,8).
 - **Seen in:** [Pallet Town](walkthrough/01_pallet_town.md).
+- **Cause:** not a porting slip: pokefirered's tiles are the same (only one metatile of each mat is `MB_SOUTH_ARROW_WARP`, the others `MB_NORMAL`), but the maps put a warp event on every tile of the mat, and `TryArrowWarp` fires only on the arrow tile.
+- **Fixed (2026-12-02):** `IsPartOfArrowWarpDoormat` in `src/field_control_avatar.c`: a tile with a warp event also warps when, walking along the mat (across the pressed direction, up to 3 tiles each way, over tiles that all have warp events), an arrow warp for that direction is found. Tested from `saves/ethan_pallet_boulder.sav`: (5,8), then DOWN, leaves the house.
 
 ### 2. Exit tiles that are warp events but not arrow warps
 
@@ -32,6 +34,7 @@ Found while playing the build headless (see `playthrough_guide.md`, "Goal"). One
 - **Expected:** the whole doormat leaves. Same cause as #1: a warp event on a tile whose behaviour is not an arrow/door warp can never fire.
 - **Workaround:** use (9,13) and (2,5).
 - **Seen in:** [Game Corner and Rocket Hideout](walkthrough/25_celadon_city--game_corner.md).
+- **Fixed (2026-12-02):** the change of #1. Tested from `saves/ethan_rocket_hideout.sav`: the elevator's (1,5) and the Game Corner's (10,13) and (11,13) all lead out.
 
 ### 3. Spinner slides leave the camera position behind (Rocket Hideout B2F, B3F)
 
@@ -39,7 +42,9 @@ Found while playing the build headless (see `playthrough_guide.md`, "Goal"). One
 - **Symptoms:** after a few slides `gSaveBlock1Ptr->pos` (which the field camera keeps) differs from the player's ObjectEvent tile by 1 to 9 tiles. The screen scrolls wrongly (duplicated or black tiles, the sprite outside the map) and `CanCameraMoveInDirection` (called for the camera-tracked player in `ObjectEventCanMoveInDirection`) then refuses moves near the map edge: on B3F, standing at (2,14) with the camera at x=0, LEFT into the open (1,14) did nothing, which closed the only way to the south-west rooms. Items are also not spawned while the camera window is elsewhere.
 - **Steps:** B3F from the stairs at (18,2): walk through the maze to (2,14), press left.
 - **Evidence:** the ObjectEvent said (2,14) and the save block (0,14); copying the ObjectEvent tile into `pos` made the move work.
-- **Workaround:** tools copy the object's tile into `pos` after every step (`tools/playthrough/emu.py: fix_pos`), and `rbfs.py` explores the real game with savestates because the static planner cannot predict slides. Not fixed in the ROM (a rebuild invalidates the savestates): the cause is in the spin movement not feeding `CameraObject`'s per-frame deltas.
+- **Workaround (before the fix):** tools copy the object's tile into `pos` after every step (`tools/playthrough/emu.py: fix_pos`; `NOFIX=1` turns it off), and `rbfs.py` explores the real game with savestates because the static planner cannot predict slides.
+- **Cause:** a frame trace (object tile, player sprite, camera sprite, `gFieldCamera`) showed each chained spin step moving the object a whole tile but the sprite only 2 pixels: `MovementAction_Spin_Step0` called `InitNpcForMovement`, which already sets `sActionFuncId` to 1, and then incremented it again, to 2 (the action's end). The step ended after one frame; the object's coordinates jumped ahead while the sprite, which the camera follows, barely moved.
+- **Fixed (2026-12-02):** the extra `sActionFuncId++` removed (`src/event_object_movement.c`). Tested from `saves/ethan_rocket_hideout.sav` on B2F with `NOFIX=1`: the slide (15,14) to (15,8) and the moves after it keep the object and the camera on the same tile, and the slide now runs at its proper speed.
 - **Seen in:** [Game Corner and Rocket Hideout](walkthrough/25_celadon_city--game_corner.md).
 
 ### Observations (not bugs)
@@ -97,4 +102,4 @@ After the Hall of Fame, with 76 POKéMON owned and One Island visited, PROF. OAK
 
 ### 13. No FLY from the TOWN MAP in the Sevii Islands
 
-At Mt. Ember's door (2026-12-02, `saves/ethan_mt_ember.sav` area), START > BAG > KEY ITEMS > TOWN MAP > USE opens the Sevii 1-2-3 page with the cursor on MT. EMBER and the ONE ISLAND fly icon drawn (so `FLAG_VISITED_ONE_ISLAND` is set). Moving the cursor: KINDLE ROAD shows its name; the tiles on and around ONE ISLAND's icon, and TREASURE BEACH below, show an empty name box, and A does nothing there. `sRegionMap_MapSectionLayout_Sevii123` puts ONE_ISLAND at (4,8) and `gRegionMapEntries` agrees, so the cursor's tile and the layout seem to disagree. Not investigated further; workaround: walk and SURF down Kindle Road.
+At Mt. Ember's door (2026-12-02, `saves/ethan_mt_ember.sav` area), START > BAG > KEY ITEMS > TOWN MAP > USE opens the Sevii 1-2-3 page with the cursor on MT. EMBER and the ONE ISLAND fly icon drawn (so `FLAG_VISITED_ONE_ISLAND` is set). Moving the cursor: KINDLE ROAD shows its name; the tiles on and around ONE ISLAND's icon, and TREASURE BEACH below, show an empty name box, and A does nothing there. `sRegionMap_MapSectionLayout_Sevii123` puts ONE_ISLAND at (4,8) and `gRegionMapEntries` agrees, so the cursor's tile and the layout seem to disagree. **Not a bug (2026-12-02):** RAM (`sRegionMap`) showed that one 6-frame hold of the D-pad moves the cursor two cells, so the cursor kept jumping over ONE ISLAND's single cell; the cells it stopped on were empty sea (no name, no FLY). On ONE ISLAND's cell the name shows and A flies (a borrowed PIDGEOT, tested outside One Island's Center). Move the cursor with short presses and read the name before A.
