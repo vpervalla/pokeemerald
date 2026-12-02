@@ -1,25 +1,25 @@
 {
  "mons": [
   {
-   "species": "gengar",
-   "id": 94,
-   "nick": "GENGAR",
-   "metloc": 140,
-   "mapsec": "MAPSEC_POKEMON_TOWER",
-   "metlevel": 15,
-   "exp": 250343,
-   "level": 63,
-   "where": "party"
-  },
-  {
    "species": "charizard",
    "id": 6,
    "nick": "CHARIZARD",
    "metloc": 127,
    "mapsec": "MAPSEC_MT_MOON",
    "metlevel": 10,
-   "exp": 212459,
+   "exp": 215888,
    "level": 60,
+   "where": "party"
+  },
+  {
+   "species": "gengar",
+   "id": 94,
+   "nick": "GENGAR",
+   "metloc": 140,
+   "mapsec": "MAPSEC_POKEMON_TOWER",
+   "metlevel": 15,
+   "exp": 250769,
+   "level": 63,
    "where": "party"
   },
   {
@@ -29,7 +29,7 @@
    "metloc": 91,
    "mapsec": "MAPSEC_CERULEAN_CITY",
    "metlevel": 12,
-   "exp": 212394,
+   "exp": 218848,
    "level": 60,
    "where": "party"
   },
@@ -51,7 +51,7 @@
    "metloc": 112,
    "mapsec": "MAPSEC_ROUTE_12",
    "metlevel": 30,
-   "exp": 270000,
+   "exp": 270180,
    "level": 60,
    "where": "party"
   },

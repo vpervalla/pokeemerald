@@ -23,11 +23,11 @@ WT = os.path.join(ROOT, "docs", "walkthrough")
 
 PAGES = []
 STATUS = {
-    "where": "Pallet Town, home (the save after the Hall of Fame)",
+    "where": "Victory Road 2F, Dawson's corner (Dawson beaten, after the Hall of Fame)",
     "party": "Gengar L63, Charizard, Blastoise, Dragonite, Snorlax, Venusaur (L60)",
     "badges": "8",
     "time": "≈240h",
-    "save": "Hall of Fame (ethan_hall_of_fame)",
+    "save": "Victory Road 2F (ethan_dawson)",
 }
 
 TYPE_COL = {"Normal": "#9aa0a8", "Fire": "#e0642e", "Water": "#4f8fdf", "Electric": "#d9a21b", "Grass": "#5aa04a", "Ice": "#5fb8c4",
