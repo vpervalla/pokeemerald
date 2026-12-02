@@ -14,4 +14,5 @@
 4. BLUE sent out ARCANINE; your call: switch to **BLASTOISE** (it took a hit coming in, 151/181). SURF took ARCANINE to 39/193; BLUE used a FULL RESTORE on it and SURF took it to 32; then BLUE withdrew ARCANINE (still 32/193) and sent out EXEGGUTOR, which took the already chosen SURF (a critical hit, resisted): 109/205. BLASTOISE 117/181.
 5. Against EXEGGUTOR, your call: **CHARIZARD** (it came in at 184/198, LEFTOVERS back to 196). One **FLAMETHROWER** knocked EXEGGUTOR out (it had drained back to 116/205).
 6. Against BLASTOISE L63, your call: **VENUSAUR** (it came in at full HP). Four RAZOR LEAFs (x2) did it (136, 106, 66, 28, down), while BLASTOISE's SKULL BASH and HYDRO PUMP took VENUSAUR to 27/195. GENGAR reached L63 (EXP. SHARE).
-7. BLUE sent ARCANINE back (32/193): paused for your call (in progress, not saved). BLUE has left: ARCANINE, RHYDON.
+7. BLUE sent ARCANINE back (32/193); your call: **DRAGONITE** (it came in unhurt while BLUE used a FULL RESTORE on ARCANINE). Three **EARTHQUAKE**s (BLUE healed it again in between) knocked it out; DRAGONITE 117/188.
+8. BLUE sent out his last, RHYDON L59 (211/211): paused for your call (in progress, not saved).
