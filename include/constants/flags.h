@@ -2012,7 +2012,7 @@
 #define FLAG_USED_CUT_ON_RUIN_VALLEY_BRAILLE        (KANTO_EXTRA_FLAGS_START + 0x060)
 #define FLAG_VISITED_OAKS_LAB                       (KANTO_EXTRA_FLAGS_START + 0x061)
 #define FLAG_WOKE_UP_ROUTE_12_SNORLAX               (KANTO_EXTRA_FLAGS_START + 0x062)
-#define FLAG_WORLD_MAP_ONE_ISLAND                   (KANTO_EXTRA_FLAGS_START + 0x063)
+#define FLAG_WORLD_MAP_ONE_ISLAND                   FLAG_VISITED_ONE_ISLAND // FRLG's world map flag = Emerald's fly flag (bug 12); KANTO_EXTRA_FLAGS_START + 0x063 is free
 // END KANTO STORY FLAGS
 
 // The CAPE BRINK tutor's ultimate moves, taught once each (FRLG's; the port had left them out)
