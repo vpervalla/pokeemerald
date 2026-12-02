@@ -116,18 +116,6 @@
  ],
  "missing": [
   {
-   "species": "grimer",
-   "via": [
-    "fishing"
-   ]
-  },
-  {
-   "species": "koffing",
-   "via": [
-    "water"
-   ]
-  },
-  {
    "species": "slowpoke",
    "via": [
     "water"

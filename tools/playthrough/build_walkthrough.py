@@ -23,11 +23,11 @@ WT = os.path.join(ROOT, "docs", "walkthrough")
 
 PAGES = []
 STATUS = {
-    "where": "Kindle Road, Ember Spa (HM06 Rock Smash)",
+    "where": "Kindle Road done, heading to Mt. Ember",
     "party": "Gengar L63, Charizard, Blastoise, Dragonite, Snorlax, Venusaur (L60)",
     "badges": "8",
     "time": "≈240h",
-    "save": "Ember Spa (ethan_hm06)",
+    "save": "Ember Spa (ethan_kindle_road)",
 }
 
 TYPE_COL = {"Normal": "#9aa0a8", "Fire": "#e0642e", "Water": "#4f8fdf", "Electric": "#d9a21b", "Grass": "#5aa04a", "Ice": "#5fb8c4",

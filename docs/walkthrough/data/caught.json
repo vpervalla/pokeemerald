@@ -1,13 +1,13 @@
 {
  "mons": [
   {
-   "species": "charizard",
-   "id": 6,
-   "nick": "CHARIZARD",
-   "metloc": 127,
-   "mapsec": "MAPSEC_MT_MOON",
-   "metlevel": 10,
-   "exp": 219811,
+   "species": "snorlax",
+   "id": 143,
+   "nick": "SNORLAX",
+   "metloc": 112,
+   "mapsec": "MAPSEC_ROUTE_12",
+   "metlevel": 30,
+   "exp": 279201,
    "level": 60,
    "where": "party"
   },
@@ -18,7 +18,7 @@
    "metloc": 140,
    "mapsec": "MAPSEC_POKEMON_TOWER",
    "metlevel": 15,
-   "exp": 251383,
+   "exp": 252973,
    "level": 63,
    "where": "party"
   },
@@ -29,7 +29,7 @@
    "metloc": 91,
    "mapsec": "MAPSEC_CERULEAN_CITY",
    "metlevel": 12,
-   "exp": 224402,
+   "exp": 224595,
    "level": 61,
    "where": "party"
   },
@@ -40,19 +40,19 @@
    "metloc": 136,
    "mapsec": "MAPSEC_KANTO_SAFARI_ZONE",
    "metlevel": 21,
-   "exp": 284174,
+   "exp": 285286,
    "level": 61,
    "where": "party"
   },
   {
-   "species": "snorlax",
-   "id": 143,
-   "nick": "SNORLAX",
-   "metloc": 112,
-   "mapsec": "MAPSEC_ROUTE_12",
-   "metlevel": 30,
-   "exp": 271277,
-   "level": 60,
+   "species": "charizard",
+   "id": 6,
+   "nick": "CHARIZARD",
+   "metloc": 127,
+   "mapsec": "MAPSEC_MT_MOON",
+   "metlevel": 10,
+   "exp": 222675,
+   "level": 61,
    "where": "party"
   },
   {
@@ -62,8 +62,8 @@
    "metloc": 93,
    "mapsec": "MAPSEC_VERMILION_CITY",
    "metlevel": 20,
-   "exp": 212440,
-   "level": 60,
+   "exp": 225690,
+   "level": 61,
    "where": "party"
   },
   {
@@ -692,6 +692,17 @@
    "exp": 85184,
    "level": null,
    "where": "box 2"
+  },
+  {
+   "species": "ponyta",
+   "id": 77,
+   "nick": "PONYTA",
+   "metloc": 150,
+   "mapsec": "MAPSEC_KINDLE_ROAD",
+   "metlevel": 34,
+   "exp": 39304,
+   "level": null,
+   "where": "box 2"
   }
  ],
  "dex_owned": [
@@ -742,6 +753,7 @@
   70,
   72,
   74,
+  77,
   84,
   88,
   89,

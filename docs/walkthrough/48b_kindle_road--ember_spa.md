@@ -12,3 +12,4 @@
 ## Story
 
 1. HM06 taken; everyone talked to. Saved as `saves/ethan_hm06.sav`.
+2. Back after the RAPIDASH hunt: standing on (13,13), the pool's middle, healed the whole party (HP, PP and VENUSAUR's burn).

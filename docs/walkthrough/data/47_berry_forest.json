@@ -295,14 +295,33 @@
    ]
   ]
  },
- "caught": [],
- "missing": [
+ "caught": [
+  {
+   "species": "noctowl",
+   "nick": "NOCTOWL",
+   "met": 37,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
+  },
+  {
+   "species": "weepinbell",
+   "nick": "WEEPINBELL",
+   "met": 35,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
+  },
   {
    "species": "exeggcute",
-   "via": [
-    "land"
-   ]
-  },
+   "nick": "EXEGGCUTE",
+   "met": 35,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
+  }
+ ],
+ "missing": [
   {
    "species": "golduck",
    "via": [
@@ -317,12 +336,6 @@
   },
   {
    "species": "hypno",
-   "via": [
-    "land"
-   ]
-  },
-  {
-   "species": "noctowl",
    "via": [
     "land"
    ]
@@ -354,12 +367,6 @@
   },
   {
    "species": "venomoth",
-   "via": [
-    "land"
-   ]
-  },
-  {
-   "species": "weepinbell",
    "via": [
     "land"
    ]

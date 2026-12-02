@@ -341,25 +341,7 @@
  ],
  "missing": [
   {
-   "species": "ditto",
-   "via": [
-    "land"
-   ]
-  },
-  {
    "species": "gloom",
-   "via": [
-    "land"
-   ]
-  },
-  {
-   "species": "noctowl",
-   "via": [
-    "land"
-   ]
-  },
-  {
-   "species": "weepinbell",
    "via": [
     "land"
    ]

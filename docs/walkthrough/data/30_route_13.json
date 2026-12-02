@@ -335,12 +335,6 @@
  "caught": [],
  "missing": [
   {
-   "species": "ditto",
-   "via": [
-    "land"
-   ]
-  },
-  {
    "species": "gloom",
    "via": [
     "land"
@@ -365,27 +359,9 @@
    ]
   },
   {
-   "species": "noctowl",
-   "via": [
-    "land"
-   ]
-  },
-  {
    "species": "slowpoke",
    "via": [
     "fishing"
-   ]
-  },
-  {
-   "species": "tentacool",
-   "via": [
-    "water"
-   ]
-  },
-  {
-   "species": "weepinbell",
-   "via": [
-    "land"
    ]
   }
  ]

@@ -20,6 +20,12 @@
     25,
     4,
     "T1"
+   ],
+   [
+    "trainer",
+    25,
+    4,
+    "T2"
    ]
   ]
  },
@@ -72,6 +78,42 @@
      "Tackle, Tail Whip"
     ]
    ]
+  },
+  {
+   "name": "Rival Blue",
+   "hint": "(25,4). Prize ¥1908. <b>Beaten.</b>",
+   "team": [
+    [
+     "pidgeot",
+     47,
+     "Feather Dance, Wing Attack, Gust, Quick Attack"
+    ],
+    [
+     "rhyhorn",
+     45,
+     "Take Down, Horn Drill, Rock Blast, Fury Attack"
+    ],
+    [
+     "growlithe",
+     45,
+     "Flame Wheel, Take Down, Leer, Agility"
+    ],
+    [
+     "exeggcute",
+     45,
+     "Solar Beam, Sleep Powder, Poison Powder, Stun Spore"
+    ],
+    [
+     "alakazam",
+     47,
+     "Psychic, Calm Mind, Future Sight, Disable"
+    ],
+    [
+     "blastoise",
+     53,
+     "Water Gun, Rain Dance, Bite, Rapid Spin"
+    ]
+   ]
   }
  ],
  "caught": [
@@ -85,12 +127,6 @@
   }
  ],
  "missing": [
-  {
-   "species": "goldeen",
-   "via": [
-    "fishing"
-   ]
-  },
   {
    "species": "gyarados",
    "via": [
@@ -107,13 +143,6 @@
    "species": "poliwhirl",
    "via": [
     "fishing"
-   ]
-  },
-  {
-   "species": "psyduck",
-   "via": [
-    "fishing",
-    "water"
    ]
   },
   {

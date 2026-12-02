@@ -291,7 +291,16 @@
    ]
   }
  ],
- "caught": [],
+ "caught": [
+  {
+   "species": "tangela",
+   "nick": "TANGELA",
+   "met": 23,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
+  }
+ ],
  "missing": [
   {
    "species": "gyarados",
@@ -327,12 +336,6 @@
    "species": "slowpoke",
    "via": [
     "fishing"
-   ]
-  },
-  {
-   "species": "tangela",
-   "via": [
-    "land"
    ]
   }
  ]

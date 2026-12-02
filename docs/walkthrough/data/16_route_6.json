@@ -196,12 +196,6 @@
  ],
  "missing": [
   {
-   "species": "goldeen",
-   "via": [
-    "fishing"
-   ]
-  },
-  {
    "species": "gyarados",
    "via": [
     "fishing"
@@ -217,13 +211,6 @@
    "species": "poliwhirl",
    "via": [
     "fishing"
-   ]
-  },
-  {
-   "species": "psyduck",
-   "via": [
-    "fishing",
-    "water"
    ]
   },
   {

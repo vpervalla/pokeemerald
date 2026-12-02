@@ -296,7 +296,7 @@
    "species": "snorlax",
    "nick": "SNORLAX",
    "met": 30,
-   "level": 45,
+   "level": 60,
    "where": "party",
    "how": "wild"
   }
@@ -324,12 +324,6 @@
    "species": "krabby",
    "via": [
     "fishing"
-   ]
-  },
-  {
-   "species": "weepinbell",
-   "via": [
-    "land"
    ]
   }
  ]

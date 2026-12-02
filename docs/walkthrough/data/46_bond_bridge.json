@@ -226,7 +226,16 @@
    ]
   ]
  },
- "caught": [],
+ "caught": [
+  {
+   "species": "persian",
+   "nick": "PERSIAN",
+   "met": 37,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
+  }
+ ],
  "missing": [
   {
    "species": "gloom",
@@ -250,12 +259,6 @@
    "species": "krabby",
    "via": [
     "fishing"
-   ]
-  },
-  {
-   "species": "persian",
-   "via": [
-    "land"
    ]
   },
   {

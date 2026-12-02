@@ -1,78 +1,77 @@
 {
  "mons": [
   {
-   "species": "charizard",
-   "name": "Charizard",
+   "species": "snorlax",
+   "name": "Snorlax",
    "lv": 60,
-   "exp": 219811,
+   "exp": 279201,
    "types": [
-    "Fire",
-    "Flying"
+    "Normal"
    ],
-   "nature": "Calm (+Sp. Def, −Attack)",
-   "ability": "Blaze",
-   "met": "Mt. Moon B2F, the cornered wild CHARMANDER L10 (Luna's quest); CHARMELEON, then CHARIZARD at L36",
-   "role": "The Fire special attacker: FLAMETHROWER, WING ATTACK, SLASH, SMOKESCREEN; holds LEFTOVERS.",
+   "nature": "Quiet (+Sp. Atk, −Speed)",
+   "ability": "Immunity",
+   "met": "Route 12 bridge, woken with the POKé FLUTE, wild L30 (Quiet, Immunity, LEFTOVERS)",
+   "role": "The bulky Normal type (272 HP at L60): BODY SLAM, BRICK BREAK, EARTHQUAKE (TM), REST; holds LEFTOVERS.",
    "stats": [
     [
      "HP",
-     198,
+     272,
      0
     ],
     [
      "Attack",
-     117,
-     -1
+     150,
+     0
     ],
     [
      "Defense",
-     108,
+     95,
      0
     ],
     [
      "Sp. Atk",
-     165,
-     0
-    ],
-    [
-     "Sp. Def",
-     124,
+     102,
      1
     ],
     [
-     "Speed",
-     155,
+     "Sp. Def",
+     156,
      0
+    ],
+    [
+     "Speed",
+     70,
+     -1
     ]
    ],
    "moves": [
     [
-     "Wing Attack",
-     "Flying",
-     "60",
-     "100%",
-     "23/35"
-    ],
-    [
-     "Flamethrower",
-     "Fire",
-     "95",
-     "100%",
-     "4/15"
-    ],
-    [
-     "Slash",
+     "Body Slam",
      "Normal",
-     "70",
+     "85",
      "100%",
-     "20/20"
+     "15/15"
     ],
     [
-     "Smokescreen",
-     "Normal",
+     "Brick Break",
+     "Fighting",
+     "75",
+     "100%",
+     "15/15"
+    ],
+    [
+     "Rest",
+     "Psychic",
      "—",
+     "—",
+     "10/10"
+    ],
+    [
+     "Earthquake",
+     "Ground",
+     "100",
      "100%",
-     "20/20"
+     "10/10"
     ]
    ]
   },
@@ -80,7 +79,7 @@
    "species": "gengar",
    "name": "Gengar",
    "lv": 63,
-   "exp": 251383,
+   "exp": 252973,
    "types": [
     "Ghost",
     "Poison"
@@ -148,7 +147,7 @@
      "Psychic",
      "90",
      "100%",
-     "8/10"
+     "10/10"
     ]
    ]
   },
@@ -156,7 +155,7 @@
    "species": "blastoise",
    "name": "Blastoise",
    "lv": 61,
-   "exp": 224402,
+   "exp": 224595,
    "types": [
     "Water"
    ],
@@ -202,7 +201,7 @@
      "Normal",
      "100",
      "100%",
-     "13/15"
+     "15/15"
     ],
     [
      "Protect",
@@ -216,7 +215,7 @@
      "Water",
      "95",
      "100%",
-     "13/15"
+     "15/15"
     ],
     [
      "Rain Dance",
@@ -231,7 +230,7 @@
    "species": "dragonite",
    "name": "Dragonite",
    "lv": 61,
-   "exp": 284174,
+   "exp": 285286,
    "types": [
     "Dragon",
     "Flying"
@@ -278,7 +277,7 @@
      "Electric",
      "75",
      "100%",
-     "12/15"
+     "15/15"
     ],
     [
      "Wing Attack",
@@ -304,85 +303,86 @@
    ]
   },
   {
-   "species": "snorlax",
-   "name": "Snorlax",
-   "lv": 60,
-   "exp": 271277,
+   "species": "charizard",
+   "name": "Charizard",
+   "lv": 61,
+   "exp": 222675,
    "types": [
-    "Normal"
+    "Fire",
+    "Flying"
    ],
-   "nature": "Quiet (+Sp. Atk, −Speed)",
-   "ability": "Immunity",
-   "met": "Route 12 bridge, woken with the POKé FLUTE, wild L30 (Quiet, Immunity, LEFTOVERS)",
-   "role": "The bulky Normal type (272 HP at L60): BODY SLAM, BRICK BREAK, EARTHQUAKE (TM), REST; holds LEFTOVERS.",
+   "nature": "Calm (+Sp. Def, −Attack)",
+   "ability": "Blaze",
+   "met": "Mt. Moon B2F, the cornered wild CHARMANDER L10 (Luna's quest); CHARMELEON, then CHARIZARD at L36",
+   "role": "The Fire special attacker: FLAMETHROWER, WING ATTACK, SLASH, SMOKESCREEN; holds LEFTOVERS.",
    "stats": [
     [
      "HP",
-     272,
+     201,
      0
     ],
     [
      "Attack",
-     150,
-     0
+     119,
+     -1
     ],
     [
      "Defense",
-     95,
+     110,
      0
     ],
     [
      "Sp. Atk",
-     102,
-     1
-    ],
-    [
-     "Sp. Def",
-     156,
+     168,
      0
     ],
     [
+     "Sp. Def",
+     126,
+     1
+    ],
+    [
      "Speed",
-     70,
-     -1
+     157,
+     0
     ]
    ],
    "moves": [
     [
-     "Body Slam",
+     "Wing Attack",
+     "Flying",
+     "60",
+     "100%",
+     "35/35"
+    ],
+    [
+     "Flamethrower",
+     "Fire",
+     "95",
+     "100%",
+     "15/15"
+    ],
+    [
+     "Slash",
      "Normal",
-     "85",
+     "70",
      "100%",
-     "14/15"
+     "20/20"
     ],
     [
-     "Brick Break",
-     "Fighting",
-     "75",
-     "100%",
-     "11/15"
-    ],
-    [
-     "Rest",
-     "Psychic",
+     "Smokescreen",
+     "Normal",
      "—",
-     "—",
-     "10/10"
-    ],
-    [
-     "Earthquake",
-     "Ground",
-     "100",
      "100%",
-     "9/10"
+     "20/20"
     ]
    ]
   },
   {
    "species": "venusaur",
    "name": "Venusaur",
-   "lv": 60,
-   "exp": 212440,
+   "lv": 61,
+   "exp": 225690,
    "types": [
     "Grass",
     "Poison"
@@ -394,32 +394,32 @@
    "stats": [
     [
      "HP",
-     195,
+     198,
      0
     ],
     [
      "Attack",
-     131,
+     135,
      0
     ],
     [
      "Defense",
-     131,
-     0
-    ],
-    [
-     "Sp. Atk",
      134,
      0
     ],
     [
+     "Sp. Atk",
+     136,
+     0
+    ],
+    [
      "Sp. Def",
-     115,
+     117,
      -1
     ],
     [
      "Speed",
-     132,
+     134,
      1
     ]
    ],

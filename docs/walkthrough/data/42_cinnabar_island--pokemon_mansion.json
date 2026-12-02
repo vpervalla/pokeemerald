@@ -417,37 +417,47 @@
    ]
   }
  ],
- "caught": [],
- "missing": [
+ "caught": [
   {
-   "species": "ditto",
-   "via": [
-    "land"
-   ]
+   "species": "koffing",
+   "nick": "KOFFING",
+   "met": 28,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
   },
   {
    "species": "grimer",
-   "via": [
-    "land"
-   ]
+   "nick": "GRIMER",
+   "met": 28,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
   },
   {
-   "species": "koffing",
-   "via": [
-    "land"
-   ]
-  },
-  {
-   "species": "muk",
-   "via": [
-    "land"
-   ]
+   "species": "ditto",
+   "nick": "DITTO",
+   "met": 30,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
   },
   {
    "species": "weezing",
-   "via": [
-    "land"
-   ]
+   "nick": "WEEZING",
+   "met": 34,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
+  },
+  {
+   "species": "muk",
+   "nick": "MUK",
+   "met": 32,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
   }
- ]
+ ],
+ "missing": []
 }

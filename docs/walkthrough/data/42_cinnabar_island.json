@@ -20,7 +20,16 @@
   "name": "CinnabarIsland",
   "markers": []
  },
- "caught": [],
+ "caught": [
+  {
+   "species": "omanyte",
+   "nick": "OMANYTE",
+   "met": 5,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
+  }
+ ],
  "missing": [
   {
    "species": "gyarados",
