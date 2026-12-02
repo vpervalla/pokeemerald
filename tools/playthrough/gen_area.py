@@ -145,6 +145,8 @@ AREAS = {
     "51_pokemon_league--champions_room": ["PokemonLeague_ChampionsRoom"],
     "48b_kindle_road": ["OneIsland_KindleRoad"],
     "48b_kindle_road--ember_spa": ["OneIsland_KindleRoad_EmberSpa"],
+    "52_mt_ember": ["MtEmber_Exterior"],
+    "52_mt_ember--ruby_path": ["MtEmber_RubyPath_1F", "MtEmber_RubyPath_B1F", "MtEmber_RubyPath_B2F", "MtEmber_RubyPath_B3F", "MtEmber_RubyPath_B4F", "MtEmber_RubyPath_B5F"],
 }
 
 
@@ -532,6 +534,8 @@ AREA_MAPSEC = {
     "45_three_island": ["MAPSEC_THREE_ISLAND"],
     "46_bond_bridge": ["MAPSEC_BOND_BRIDGE"],
     "47_berry_forest": ["MAPSEC_BERRY_FOREST"],
+    "48b_kindle_road": ["MAPSEC_KINDLE_ROAD"],
+    "52_mt_ember": ["MAPSEC_MT_EMBER"],
 }
 # the area whose wild tables decide what is "still missing" (several data files share a map section)
 HOW = {("pikachu", "MAPSEC_PALLET_TOWN"): "gift from Prof. Oak", ("squirtle", "MAPSEC_CERULEAN_CITY"): "gift (the house at (17,11))",

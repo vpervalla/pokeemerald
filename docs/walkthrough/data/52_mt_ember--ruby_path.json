@@ -1,0 +1,75 @@
+{
+ "title": "Ruby Path",
+ "tab": "Ruby Path",
+ "sub": "Rock Smash, boulders and the RUBY",
+ "trainers": [],
+ "items": [],
+ "map": [
+  {
+   "name": "MtEmber_RubyPath_1F",
+   "markers": []
+  },
+  {
+   "name": "MtEmber_RubyPath_B1F",
+   "markers": []
+  },
+  {
+   "name": "MtEmber_RubyPath_B2F",
+   "markers": []
+  },
+  {
+   "name": "MtEmber_RubyPath_B3F",
+   "markers": []
+  },
+  {
+   "name": "MtEmber_RubyPath_B4F",
+   "markers": []
+  },
+  {
+   "name": "MtEmber_RubyPath_B5F",
+   "markers": []
+  }
+ ],
+ "wild": [
+  [
+   "MAP_MT_EMBER_RUBY_PATH_1F",
+   "land_mons",
+   "Tall grass (MtEmber_RubyPath_1F)"
+  ],
+  [
+   "MAP_MT_EMBER_RUBY_PATH_1F",
+   "rock_smash_mons",
+   "Rock Smash (MtEmber_RubyPath_1F)"
+  ],
+  [
+   "MAP_MT_EMBER_RUBY_PATH_B1F",
+   "land_mons",
+   "Tall grass (MtEmber_RubyPath_B1F)"
+  ],
+  [
+   "MAP_MT_EMBER_RUBY_PATH_B1F",
+   "rock_smash_mons",
+   "Rock Smash (MtEmber_RubyPath_B1F)"
+  ],
+  [
+   "MAP_MT_EMBER_RUBY_PATH_B2F",
+   "land_mons",
+   "Tall grass (MtEmber_RubyPath_B2F)"
+  ],
+  [
+   "MAP_MT_EMBER_RUBY_PATH_B2F",
+   "rock_smash_mons",
+   "Rock Smash (MtEmber_RubyPath_B2F)"
+  ],
+  [
+   "MAP_MT_EMBER_RUBY_PATH_B3F",
+   "land_mons",
+   "Tall grass (MtEmber_RubyPath_B3F)"
+  ],
+  [
+   "MAP_MT_EMBER_RUBY_PATH_B3F",
+   "rock_smash_mons",
+   "Rock Smash (MtEmber_RubyPath_B3F)"
+  ]
+ ]
+}

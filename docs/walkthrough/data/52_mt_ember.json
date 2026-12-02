@@ -1,0 +1,239 @@
+{
+ "title": "Mt. Ember",
+ "tab": "Mt. Ember",
+ "sub": "Rapidash, Magmar and the Rocket password",
+ "trainers": [
+  {
+   "name": "Crush Girl Jocelyn",
+   "hint": "(22,35). Prize ¥912. <b>Beaten.</b>",
+   "team": [
+    [
+     "hitmonchan",
+     38,
+     "—"
+    ],
+    [
+     "hitmonchan",
+     38,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Pokémon Ranger Logan",
+   "hint": "(15,28). Prize ¥1920. <b>Beaten.</b>",
+   "team": [
+    [
+     "exeggcute",
+     37,
+     "Sleep Powder, Poison Powder, Stun Spore, Confusion"
+    ],
+    [
+     "exeggutor",
+     40,
+     "Egg Bomb, Stomp, Confusion, Hypnosis"
+    ]
+   ]
+  },
+  {
+   "name": "Pokémon Ranger Beth",
+   "hint": "(14,42). Prize ¥1824. <b>Beaten.</b>",
+   "team": [
+    [
+     "bellsprout",
+     38,
+     "—"
+    ],
+    [
+     "gloom",
+     38,
+     "—"
+    ],
+    [
+     "gloom",
+     38,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Team Rocket Grunt",
+   "hint": "Prize ¥1184. <b>Beaten.</b>",
+   "team": [
+    [
+     "cubone",
+     37,
+     "—"
+    ],
+    [
+     "marowak",
+     37,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Team Rocket Grunt",
+   "hint": "Prize ¥1120. <b>Beaten.</b>",
+   "team": [
+    [
+     "rattata",
+     35,
+     "—"
+    ],
+    [
+     "raticate",
+     35,
+     "—"
+    ],
+    [
+     "sandshrew",
+     35,
+     "—"
+    ],
+    [
+     "sandslash",
+     35,
+     "—"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "kind": "item",
+   "n": "1",
+   "text": "Ultra Ball at (13,6).",
+   "chip": "no",
+   "chipText": "Not collected"
+  },
+  {
+   "kind": "item",
+   "n": "2",
+   "text": "Fire Stone at (38,10).",
+   "chip": "no",
+   "chipText": "Not collected"
+  },
+  {
+   "kind": "item",
+   "n": "3",
+   "text": "Dire Hit at (48,20).",
+   "chip": "no",
+   "chipText": "Not collected"
+  },
+  {
+   "kind": "hidden",
+   "n": "4",
+   "text": "Hidden Fire Stone at (18,17).",
+   "chip": "no",
+   "chipText": "Not found"
+  },
+  {
+   "kind": "hidden",
+   "n": "5",
+   "text": "Hidden Ultra Ball at (8,30).",
+   "chip": "no",
+   "chipText": "Not found"
+  }
+ ],
+ "map": {
+  "name": "MtEmber_Exterior",
+  "markers": [
+   [
+    "item",
+    13,
+    6,
+    "1"
+   ],
+   [
+    "item",
+    38,
+    10,
+    "2"
+   ],
+   [
+    "item",
+    48,
+    20,
+    "3"
+   ],
+   [
+    "hidden",
+    18,
+    17,
+    "4"
+   ],
+   [
+    "hidden",
+    8,
+    30,
+    "5"
+   ],
+   [
+    "trainer",
+    22,
+    35,
+    "T1"
+   ],
+   [
+    "trainer",
+    15,
+    28,
+    "T2"
+   ],
+   [
+    "trainer",
+    14,
+    42,
+    "T3"
+   ]
+  ]
+ },
+ "wild": [
+  [
+   "MAP_MT_EMBER_EXTERIOR",
+   "land_mons",
+   "Tall grass"
+  ],
+  [
+   "MAP_MT_EMBER_EXTERIOR",
+   "rock_smash_mons",
+   "Rock Smash"
+  ]
+ ],
+ "caught": [
+  {
+   "species": "rapidash",
+   "nick": "RAPIDASH",
+   "met": 39,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
+  },
+  {
+   "species": "magmar",
+   "nick": "MAGMAR",
+   "met": 38,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
+  },
+  {
+   "species": "slugma",
+   "nick": "SLUGMA",
+   "met": 26,
+   "level": null,
+   "where": "box 3",
+   "how": "wild"
+  },
+  {
+   "species": "graveler",
+   "nick": "GRAVELER",
+   "met": 36,
+   "level": null,
+   "where": "box 3",
+   "how": "wild"
+  }
+ ],
+ "missing": []
+}

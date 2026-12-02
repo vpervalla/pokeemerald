@@ -491,12 +491,5 @@
    "how": "wild"
   }
  ],
- "missing": [
-  {
-   "species": "graveler",
-   "via": [
-    "rock"
-   ]
-  }
- ]
+ "missing": []
 }

@@ -370,5 +370,53 @@
     "T12"
    ]
   ]
- }
+ },
+ "caught": [
+  {
+   "species": "ponyta",
+   "nick": "PONYTA",
+   "met": 34,
+   "level": null,
+   "where": "box 2",
+   "how": "wild"
+  }
+ ],
+ "missing": [
+  {
+   "species": "gyarados",
+   "via": [
+    "fishing"
+   ]
+  },
+  {
+   "species": "horsea",
+   "via": [
+    "fishing"
+   ]
+  },
+  {
+   "species": "krabby",
+   "via": [
+    "fishing"
+   ]
+  },
+  {
+   "species": "seadra",
+   "via": [
+    "fishing"
+   ]
+  },
+  {
+   "species": "slowpoke",
+   "via": [
+    "fishing"
+   ]
+  },
+  {
+   "species": "tentacruel",
+   "via": [
+    "water"
+   ]
+  }
+ ]
 }

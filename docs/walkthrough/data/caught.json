@@ -1,14 +1,14 @@
 {
  "mons": [
   {
-   "species": "snorlax",
-   "id": 143,
-   "nick": "SNORLAX",
-   "metloc": 112,
-   "mapsec": "MAPSEC_ROUTE_12",
-   "metlevel": 30,
-   "exp": 279201,
-   "level": 60,
+   "species": "dragonite",
+   "id": 149,
+   "nick": "DRAGONITE",
+   "metloc": 136,
+   "mapsec": "MAPSEC_KANTO_SAFARI_ZONE",
+   "metlevel": 21,
+   "exp": 292342,
+   "level": 61,
    "where": "party"
   },
   {
@@ -18,8 +18,19 @@
    "metloc": 140,
    "mapsec": "MAPSEC_POKEMON_TOWER",
    "metlevel": 15,
-   "exp": 252973,
+   "exp": 253828,
    "level": 63,
+   "where": "party"
+  },
+  {
+   "species": "snorlax",
+   "id": 143,
+   "nick": "SNORLAX",
+   "metloc": 112,
+   "mapsec": "MAPSEC_ROUTE_12",
+   "metlevel": 30,
+   "exp": 299350,
+   "level": 62,
    "where": "party"
   },
   {
@@ -29,18 +40,7 @@
    "metloc": 91,
    "mapsec": "MAPSEC_CERULEAN_CITY",
    "metlevel": 12,
-   "exp": 224595,
-   "level": 61,
-   "where": "party"
-  },
-  {
-   "species": "dragonite",
-   "id": 149,
-   "nick": "DRAGONITE",
-   "metloc": 136,
-   "mapsec": "MAPSEC_KANTO_SAFARI_ZONE",
-   "metlevel": 21,
-   "exp": 285286,
+   "exp": 230744,
    "level": 61,
    "where": "party"
   },
@@ -703,6 +703,50 @@
    "exp": 39304,
    "level": null,
    "where": "box 2"
+  },
+  {
+   "species": "rapidash",
+   "id": 78,
+   "nick": "RAPIDASH",
+   "metloc": 175,
+   "mapsec": "MAPSEC_MT_EMBER",
+   "metlevel": 39,
+   "exp": 59319,
+   "level": null,
+   "where": "box 2"
+  },
+  {
+   "species": "magmar",
+   "id": 126,
+   "nick": "MAGMAR",
+   "metloc": 175,
+   "mapsec": "MAPSEC_MT_EMBER",
+   "metlevel": 38,
+   "exp": 54872,
+   "level": null,
+   "where": "box 2"
+  },
+  {
+   "species": "slugma",
+   "id": 218,
+   "nick": "SLUGMA",
+   "metloc": 175,
+   "mapsec": "MAPSEC_MT_EMBER",
+   "metlevel": 26,
+   "exp": 17576,
+   "level": null,
+   "where": "box 3"
+  },
+  {
+   "species": "graveler",
+   "id": 75,
+   "nick": "GRAVELER",
+   "metloc": 175,
+   "mapsec": "MAPSEC_MT_EMBER",
+   "metlevel": 36,
+   "exp": 40007,
+   "level": null,
+   "where": "box 3"
   }
  ],
  "dex_owned": [
@@ -753,7 +797,9 @@
   70,
   72,
   74,
+  75,
   77,
+  78,
   84,
   88,
   89,
@@ -771,6 +817,7 @@
   110,
   114,
   118,
+  126,
   129,
   131,
   132,
@@ -782,6 +829,7 @@
   149,
   163,
   164,
-  167
+  167,
+  218
  ]
 }

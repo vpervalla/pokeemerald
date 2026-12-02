@@ -23,11 +23,11 @@ WT = os.path.join(ROOT, "docs", "walkthrough")
 
 PAGES = []
 STATUS = {
-    "where": "Kindle Road done, heading to Mt. Ember",
+    "where": "One Island Center: RUBY delivered, RAINBOW PASS",
     "party": "Gengar L63, Charizard, Blastoise, Dragonite, Snorlax, Venusaur (L60)",
     "badges": "8",
     "time": "≈240h",
-    "save": "Ember Spa (ethan_kindle_road)",
+    "save": "One Island Center (ethan_rainbow_pass)",
 }
 
 TYPE_COL = {"Normal": "#9aa0a8", "Fire": "#e0642e", "Water": "#4f8fdf", "Electric": "#d9a21b", "Grass": "#5aa04a", "Ice": "#5fb8c4",

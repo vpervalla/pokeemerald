@@ -553,6 +553,9 @@ The repo's `.gitignore` has `*.sa*`, so commit saves with `git add -f`.
 | `saves/ethan_national_dex.sav` | Oak's lab: NATIONAL POKéDEX (bug 12 fixed). |
 | `saves/ethan_celio_ruby.sav` | One Island Center: BILL's farewell scene done, CELIO asks for the gemstone (the RUBY). Next: Kindle Road, Mt. Ember. |
 | `saves/ethan_hm06.sav` | Kindle Road's EMBER SPA: HM06 ROCK SMASH; ABIGAIL, CLAIRE, BRYCE, MIK & KIA, HUGH beaten. |
+| `saves/ethan_kindle_road.sav` | Kindle Road, Ember Spa pool: all 12 trainer groups beaten, items taken, PONYTA caught, party healed. Next: Mt. Ember. |
+| `saves/ethan_mt_ember.sav` | Mt. Ember at the Ruby Path door: RAPIDASH and MAGMAR caught, Beth/Jocelyn/Logan and both Rocket grunts beaten, first password heard. |
+| `saves/ethan_rainbow_pass.sav` | One Island Center: RUBY given to CELIO, RAINBOW PASS and the extra TOWN MAP page; SLUGMA, GRAVELER caught. Next: the SAPPHIRE. |
 | `saves/ethan_celadon.sav` | Celadon City streets swept (Leaf beaten, Ether, PP Up), ALAKAZAM L33 with CALM MIND; VENUSAUR L34, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L27, PIKACHU L34; ¥21807. Buildings not visited: Department Store, Game Corner (Silph Scope), Mansion (Tea), Gym (Erika). |
 | `saves/ethan_route12.sav` | Route 12's lookout (gatehouse 2F): Route 10 finished (Mark and the Max Ether need SURF), Route 12 swept down to the sleeping SNORLAX (4 fishermen, the young couple, the hidden Hyper Potion), TM27 taken; VENUSAUR L34, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L27, ALAKAZAM L32, PIKACHU L33; ¥19827. TM48 (18,36) unreachable; the wild grass is south of the Snorlax. |
 | `saves/ethan_route8.sav` | Route 8, in the west gatehouse (the Saffron guard wants TEA): Route 8 and the Underground Path's east tunnel swept (all trainers, 3 berries, 7 hidden items), GROWLITHE and VULPIX caught; VENUSAUR L33, WARTORTLE L32, CHARMELEON L35, DR VENKMAN (GENGAR) L26, ALAKAZAM L32, PIKACHU L33; ¥14531. Next: the tunnel's west end leads to Route 7 and Celadon. |
@@ -700,6 +703,10 @@ A rebuild moves code addresses, and a savestate (`cur.ss`, `hist/`) keeps pointe
 ## Rare Candies and TMs
 
 `candy SLOT TARGET` uses RARE CANDYs from the open bag (cursor on RARE CANDY) on party SLOT up to level TARGET; it walks the party cursor from slot 0 every time (the cursor is remembered across uses but not after backing out). It stops on a move-learn text, but run it only up to the level before a known learnset move (`grep` the species in `src/data/pokemon/level_up_learnsets.h`) and do that level by hand: this game says "X wants to learn the move Y" and then "Should a move be deleted and replaced with Y?", and a stray A forgets the top move ("1, 2, and... Poof!"). An evolution plays out on its own (wait, don't press B). TMs are used up when taught; `save_edit.py additem ITEM QTY` adds items (TMs to the TM case).
+
+## Rock Smash routes: `rswalk`
+
+`rswalk "TOKENS"` walks a route like `bwalk`; a step blocked by a ROCK SMASH rock (or a boulder before STRENGTH is on) gets face + A + YES and is tried again. Plan with `GONE="<rock tiles>" REACH=X,Y boulder_plan.py MAP PX PY` so the planner walks through the rocks. Used for Mt. Ember's Ruby Path. A trainer who walks up to you stays where he stopped and can block a one-tile corridor until the map is left (Ranger LOGAN on Mt. Ember).
 
 ## FLY from the TOWN MAP
 

@@ -9,9 +9,9 @@ g $(for k in $(seq 40); do echo -n "hU3 w3 "; done) >/dev/null 2>&1             
 [ "${IDX:-0}" -gt 0 ] && g $(for k in $(seq $IDX); do echo -n "hD3 w4 "; done) >/dev/null 2>&1
 for i in $(seq 1 ${2:-1}); do
   g A w40 A w70 >/dev/null 2>&1                                          # the item, USE: opens the party list
-  g hL4 w20 >/dev/null 2>&1                                              # the cursor is remembered: go to slot 0 first
-  [ "$1" -ge 1 ] && g hR4 w20 >/dev/null 2>&1
-  for k in $(seq 2 $1); do g hD4 w15 >/dev/null 2>&1; done
+  g hL6 w20 >/dev/null 2>&1                                              # the cursor is remembered: go to slot 0 first
+  [ "$1" -ge 1 ] && g hR6 w20 >/dev/null 2>&1
+  for k in $(seq 2 $1); do g hD6 w15 >/dev/null 2>&1; done
   g A w200 A w60 A w60 >/dev/null 2>&1; g w100 >/dev/null 2>&1
 done
 g B w30 B w30 B w30 B w30 >/dev/null 2>&1

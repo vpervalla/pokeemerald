@@ -1,0 +1,18 @@
+#!/bin/bash
+# rswalk "U3 L2 ..." : like bwalk, but a step blocked by a ROCK SMASH rock smashes it (face, A, YES) and steps again.
+# Plan with boulder_plan.py and GONE="<the rocks' tiles>" so the planner walks through them.
+D=$(dirname "$0")
+pos(){ st | head -1 | sed 's/.*pos (\([0-9]*\),\([0-9]*\)).*/\1 \2/'; }
+for tok in $1; do
+  d=${tok:0:1}; n=${tok:1}; n=${n//\*/}
+  for i in $(seq 1 $n); do
+    for try in 1 2 3; do
+      p0=$(pos); out=$(bwalk "${d}1" 2>&1); p1=$(pos)
+      [ "$p0" != "$p1" ] && break
+      g h${d}6 w10 A w70 A w70 A w250 B w40 B w40 >/dev/null 2>&1   # a rock: "use ROCK SMASH?" YES
+      inbattle | grep -q battle && { AUTOLEAD=0 SWITCH=auto TYPES=move fight 0 40 | tail -1 | cut -c1-80; for k in 1 2 3; do g B w40 >/dev/null; done; }
+    done
+    [ "$p0" = "$p1" ] && { echo "blocked at ($p0) going $d"; exit 1; }
+  done
+done
+echo "at $(pos)"
