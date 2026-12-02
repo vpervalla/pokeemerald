@@ -1,0 +1,374 @@
+{
+ "trainers": [
+  {
+   "name": "Swimmer F Maria",
+   "hint": "(11,32). Prize ¥296. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "seadra",
+     37,
+     "—"
+    ],
+    [
+     "seadra",
+     37,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Swimmer F Abigail",
+   "hint": "(17,132). Prize ¥296. <b>Beaten.</b>",
+   "team": [
+    [
+     "psyduck",
+     35,
+     "—"
+    ],
+    [
+     "psyduck",
+     36,
+     "—"
+    ],
+    [
+     "golduck",
+     37,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Swimmer M Finn",
+   "hint": "(7,39). Prize ¥304. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "starmie",
+     38,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Swimmer M Garrett",
+   "hint": "(19,79). Prize ¥304. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "shellder",
+     35,
+     "—"
+    ],
+    [
+     "cloyster",
+     35,
+     "—"
+    ],
+    [
+     "wartortle",
+     38,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Fisherman Tommy",
+   "hint": "(15,25). Prize ¥1400. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "goldeen",
+     33,
+     "—"
+    ],
+    [
+     "goldeen",
+     33,
+     "—"
+    ],
+    [
+     "seaking",
+     35,
+     "—"
+    ],
+    [
+     "seaking",
+     35,
+     "—"
+    ],
+    [
+     "seaking",
+     35,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Crush Girl Sharon",
+   "hint": "(9,53). Prize ¥888. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "mankey",
+     37,
+     "—"
+    ],
+    [
+     "primeape",
+     37,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Crush Girl Tanya",
+   "hint": "(18,105). Prize ¥912. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "hitmonlee",
+     38,
+     "—"
+    ],
+    [
+     "hitmonchan",
+     38,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Black Belt Shea",
+   "hint": "(16,64). Prize ¥1216. <b>Not fought yet.</b>",
+   "team": [
+    [
+     "machop",
+     38,
+     "—"
+    ],
+    [
+     "machoke",
+     38,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Black Belt Hugh",
+   "hint": "(11,64). Prize ¥1184. <b>Beaten.</b>",
+   "team": [
+    [
+     "machop",
+     37,
+     "—"
+    ],
+    [
+     "machoke",
+     37,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Camper Bryce",
+   "hint": "(11,89). Prize ¥576. <b>Beaten.</b>",
+   "team": [
+    [
+     "nidorino",
+     36,
+     "—"
+    ],
+    [
+     "raticate",
+     36,
+     "—"
+    ],
+    [
+     "sandslash",
+     36,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Picnicker Claire",
+   "hint": "(9,108). Prize ¥560. <b>Beaten.</b>",
+   "team": [
+    [
+     "meowth",
+     35,
+     "—"
+    ],
+    [
+     "meowth",
+     35,
+     "—"
+    ],
+    [
+     "pikachu",
+     35,
+     "—"
+    ],
+    [
+     "clefairy",
+     35,
+     "—"
+    ]
+   ]
+  },
+  {
+   "name": "Crush Kin Mik & Kia",
+   "hint": "(8,68). Prize ¥936. <b>Beaten.</b>",
+   "team": [
+    [
+     "machoke",
+     39,
+     "—"
+    ],
+    [
+     "primeape",
+     39,
+     "—"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "kind": "item",
+   "n": "1",
+   "text": "Ether at (15,70).",
+   "chip": "no",
+   "chipText": "Not collected"
+  },
+  {
+   "kind": "item",
+   "n": "2",
+   "text": "Max Repel at (17,103).",
+   "chip": "no",
+   "chipText": "Not collected"
+  },
+  {
+   "kind": "item",
+   "n": "3",
+   "text": "Carbos at (18,114).",
+   "chip": "no",
+   "chipText": "Not collected"
+  }
+ ],
+ "wild": [
+  [
+   "MAP_ONE_ISLAND_KINDLE_ROAD",
+   "land_mons",
+   "Tall grass"
+  ],
+  [
+   "MAP_ONE_ISLAND_KINDLE_ROAD",
+   "water_mons",
+   "Surfing"
+  ],
+  [
+   "MAP_ONE_ISLAND_KINDLE_ROAD",
+   "fishing_mons",
+   "Fishing"
+  ],
+  [
+   "MAP_ONE_ISLAND_KINDLE_ROAD",
+   "rock_smash_mons",
+   "Rock Smash"
+  ]
+ ],
+ "sub": "Swimmers, black belts and Rock Smash rocks",
+ "title": "Kindle Road",
+ "tab": "Kindle Road",
+ "map": {
+  "name": "OneIsland_KindleRoad",
+  "markers": [
+   [
+    "item",
+    15,
+    70,
+    "1"
+   ],
+   [
+    "item",
+    17,
+    103,
+    "2"
+   ],
+   [
+    "item",
+    18,
+    114,
+    "3"
+   ],
+   [
+    "trainer",
+    11,
+    32,
+    "T1"
+   ],
+   [
+    "trainer",
+    17,
+    132,
+    "T2"
+   ],
+   [
+    "trainer",
+    7,
+    39,
+    "T3"
+   ],
+   [
+    "trainer",
+    19,
+    79,
+    "T4"
+   ],
+   [
+    "trainer",
+    15,
+    25,
+    "T5"
+   ],
+   [
+    "trainer",
+    9,
+    53,
+    "T6"
+   ],
+   [
+    "trainer",
+    18,
+    105,
+    "T7"
+   ],
+   [
+    "trainer",
+    16,
+    64,
+    "T8"
+   ],
+   [
+    "trainer",
+    11,
+    64,
+    "T9"
+   ],
+   [
+    "trainer",
+    11,
+    89,
+    "T10"
+   ],
+   [
+    "trainer",
+    9,
+    108,
+    "T11"
+   ],
+   [
+    "trainer",
+    8,
+    68,
+    "T12"
+   ]
+  ]
+ }
+}
