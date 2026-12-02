@@ -23,7 +23,7 @@ WT = os.path.join(ROOT, "docs", "walkthrough")
 
 PAGES = []
 STATUS = {
-    "where": "Hall of Fame: Pokémon League Champion (title screen after the credits)",
+    "where": "Pallet Town, home (the save after the Hall of Fame)",
     "party": "Gengar L63, Charizard, Blastoise, Dragonite, Snorlax, Venusaur (L60)",
     "badges": "8",
     "time": "≈240h",

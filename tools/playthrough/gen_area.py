@@ -189,6 +189,10 @@ for f in ("src/data/kanto_trainers.h", "src/data/lab_trainers.h"):
 GAP = {k: int(v) for k, v in re.findall(r"#define\s+(KANTO_TRAINERS_GAP_\w+)\s+(\d+)", read("include/constants/opponents_kanto.h"))}
 
 
+CLEARED_BEATEN = ["TRAINER_KANTO_CHAMPION_FIRST_SQUIRTLE"]   # Champion BLUE, 2026-12-02 (Hall of Fame)
+GAP_IDS = {m.group(1): int(m.group(2)) for m in re.finditer(r"#define (TRAINER_KANTO_\w+)\s+(\d+)", open(os.path.join(R, "include/constants/opponents_kanto.h")).read())}
+
+
 def flag_index(tid):
     """battle_setup.c's GetTrainerFlag for a Kanto trainer: the id minus the unused gap, then the id's offset in the Kanto block."""
     if tid >= GAP["KANTO_TRAINERS_GAP_START"] + GAP["KANTO_TRAINERS_GAP_SIZE"]:
@@ -564,6 +568,10 @@ def caught_for(k):
 
 def main(keys):
     beaten = flags()
+    # trainers beaten in this run whose flags the game clears again (the Hall of Fame resets the Champion for rematches,
+    # Kanto_EventScript_ResetEliteFour): count them as beaten
+    if beaten is not None:
+        beaten |= {flag_index(GAP_IDS[c]) for c in CLEARED_BEATEN if c in GAP_IDS}
     for k in keys:
         maps = AREAS[k]
         p = os.path.join(WT, k + ".json")
