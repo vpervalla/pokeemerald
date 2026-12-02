@@ -15,6 +15,8 @@
 3. On later visits MOM heals the whole party for free ("ETHAN! You should take a quick rest." ... "Oh, good! You and your POKéMON are looking great. Take care now!").
 4. Before Route 21 (FLY from Route 20, 6 badges): MOM healed the whole party, BLASTOISE fainted and DRAGONAIR low included (see [Route 21](41_route_21.md)).
 
+- **After the Hall of Fame** (the save starts upstairs): MOM: "ETHAN! You're up! Good morning, CHAMPION! The phone rang while you were asleep. It was BLAINE, the GYM LEADER on CINNABAR ISLAND. He sounded worried. Strangers in red and blue uniforms broke into the old POKéMON MANSION. He asked if you could come to his GYM right away." (Not done yet.)
+
 ## Bugs
 
 - [Bug 1](../playthrough_bugs.md): the exit tile (5,8) does nothing.

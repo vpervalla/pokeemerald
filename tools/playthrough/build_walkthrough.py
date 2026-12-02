@@ -23,11 +23,11 @@ WT = os.path.join(ROOT, "docs", "walkthrough")
 
 PAGES = []
 STATUS = {
-    "where": "Victory Road 2F, Dawson's corner (Dawson beaten, after the Hall of Fame)",
+    "where": "One Island Pokémon Center (Celio wants a gemstone: the Ruby)",
     "party": "Gengar L63, Charizard, Blastoise, Dragonite, Snorlax, Venusaur (L60)",
     "badges": "8",
     "time": "≈240h",
-    "save": "Victory Road 2F (ethan_dawson)",
+    "save": "One Island Center (ethan_celio_ruby)",
 }
 
 TYPE_COL = {"Normal": "#9aa0a8", "Fire": "#e0642e", "Water": "#4f8fdf", "Electric": "#d9a21b", "Grass": "#5aa04a", "Ice": "#5fb8c4",

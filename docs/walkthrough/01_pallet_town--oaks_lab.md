@@ -15,3 +15,5 @@
    - He gives **five POKé BALLS** ("you must catch them to obtain complete data"). ![Balls](img/01_pokeballs_received.png)
    - He explains catching; BLUE: "I'll borrow a TOWN MAP from my sis!" and leaves. Setting `VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN` to 1 here is what lets the old man in Viridian teach catching.
 4. Return visit (after the Boulder Badge): OAK rates the Pokédex: "The amount of progress you've made on your POKéDEX is: 15 POKéMON seen and 7 POKéMON owned. PROF. OAK's rating: ...".
+
+- **The NATIONAL POKéDEX** (after the Hall of Fame, 76 owned): talking to OAK only rated the POKéDEX at first: **bug 12** (his check reads a FireRed world-map flag the port never set; fixed). Then: "Ah, now this is excellent! ETHAN, I have another important favor to ask of you..." BLUE barges in, OAK takes both POKéDEX units: "ETHAN's POKéDEX was upgraded!" Saved as `saves/ethan_national_dex.sav`.
