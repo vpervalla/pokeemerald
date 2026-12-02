@@ -497,7 +497,8 @@
      28,
      28
     ],
-    "page": "mt-ember"
+    "page": "mt-ember",
+    "lbl": "right"
    },
    {
     "label": "Kindle Road",
@@ -507,7 +508,8 @@
      56,
      92
     ],
-    "page": "kindle-road"
+    "page": "kindle-road",
+    "lbl": "right"
    },
    {
     "label": "One Island",
@@ -517,7 +519,8 @@
      40,
      44
     ],
-    "page": "one-island"
+    "page": "one-island",
+    "lbl": "left"
    },
    {
     "label": "Treasure Beach",
@@ -527,7 +530,8 @@
      44,
      20
     ],
-    "page": null
+    "page": null,
+    "lbl": "below"
    },
    {
     "label": "Cape Brink",
@@ -537,7 +541,8 @@
      52,
      28
     ],
-    "page": "two-island--cape-brink"
+    "page": "two-island--cape-brink",
+    "lbl": "right"
    },
    {
     "label": "Two Island",
@@ -547,7 +552,8 @@
      60,
      40
     ],
-    "page": "two-island"
+    "page": "two-island",
+    "lbl": "below"
    },
    {
     "label": "Berry Forest",
@@ -557,7 +563,8 @@
      44,
      34
     ],
-    "page": "berry-forest"
+    "page": "berry-forest",
+    "lbl": "below"
    },
    {
     "label": "Bond Bridge",
@@ -567,7 +574,8 @@
      24,
      20
     ],
-    "page": "bond-bridge"
+    "page": "bond-bridge",
+    "lbl": "above"
    },
    {
     "label": "Three Island",
@@ -577,7 +585,8 @@
      76,
      72
     ],
-    "page": "three-island"
+    "page": "three-island",
+    "lbl": "below"
    },
    {
     "label": "Four Island",
@@ -587,37 +596,151 @@
      66,
      64
     ],
-    "page": null
+    "page": null,
+    "lbl": "right"
    },
    {
     "label": "Five Island",
     "box": [
-     384,
-     380,
-     84,
-     76
+     392,
+     388,
+     40,
+     34
     ],
-    "page": null
+    "page": null,
+    "lbl": "left"
    },
    {
     "label": "Seven Island",
     "box": [
      126,
-     564,
-     64,
-     164
+     590,
+     34,
+     30
     ],
-    "page": null
+    "page": null,
+    "lbl": "left"
    },
    {
     "label": "Six Island",
     "box": [
-     336,
-     560,
-     70,
-     108
+     345,
+     566,
+     32,
+     40
     ],
-    "page": null
+    "page": null,
+    "lbl": "left"
+   },
+   {
+    "label": "Resort Gorgeous",
+    "box": [
+     404,
+     338,
+     76,
+     20
+    ],
+    "page": null,
+    "lbl": "above"
+   },
+   {
+    "label": "Water Labyrinth",
+    "box": [
+     360,
+     372,
+     26,
+     22
+    ],
+    "page": null,
+    "lbl": "left"
+   },
+   {
+    "label": "Five Isle Meadow",
+    "box": [
+     420,
+     410,
+     34,
+     40
+    ],
+    "page": null,
+    "lbl": "left"
+   },
+   {
+    "label": "Memorial Pillar",
+    "box": [
+     454,
+     414,
+     24,
+     62
+    ],
+    "page": null,
+    "lbl": "below"
+   },
+   {
+    "label": "Outcast Island",
+    "box": [
+     322,
+     518,
+     28,
+     40
+    ],
+    "page": null,
+    "lbl": "above"
+   },
+   {
+    "label": "Water Path",
+    "box": [
+     378,
+     566,
+     26,
+     64
+    ],
+    "page": null,
+    "lbl": "right"
+   },
+   {
+    "label": "Ruin Valley",
+    "box": [
+     345,
+     612,
+     50,
+     56
+    ],
+    "page": null,
+    "lbl": "left"
+   },
+   {
+    "label": "Trainer Tower",
+    "box": [
+     130,
+     560,
+     26,
+     28
+    ],
+    "page": null,
+    "lbl": "left"
+   },
+   {
+    "label": "Sevault Canyon",
+    "box": [
+     130,
+     622,
+     60,
+     98
+    ],
+    "page": null,
+    "lbl": "right"
+   },
+   {
+    "label": "Tanoby Ruins",
+    "box": [
+     96,
+     716,
+     150,
+     30
+    ],
+    "page": null,
+    "lbl": "below"
    }
   ]
  }

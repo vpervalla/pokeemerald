@@ -458,11 +458,14 @@ def kmap_html(spec, pages, current=None, compact=False, kind="kmap"):
     for sp in spec["spots"]:
         x, y, bw, bh = sp["box"]
         pos = f'left:{x / w * 100:.2f}%;top:{y / h * 100:.2f}%;width:{bw / w * 100:.2f}%;height:{bh / h * 100:.2f}%'
+        # the Sevii picture has no names on it: a spot with "lbl" (above/below/left/right) shows its name beside the box
+        name = (f'<span class="lbl {sp["lbl"]}">{esc(sp["label"])}</span>' if sp.get("lbl")
+                else f'<span class="sr">{esc(sp["label"])}</span>')
         if sp.get("page") in ids:
             here = " here" if sp["page"] == current else ""
-            hs += f'<a class="hs ok{here}" style="{pos}" href="#{sp["page"]}" title="{esc(sp["label"])}: {esc(ids[sp["page"]])}"><span class="sr">{esc(sp["label"])}</span></a>'
+            hs += f'<a class="hs ok{here}" style="{pos}" href="#{sp["page"]}" title="{esc(sp["label"])}: {esc(ids[sp["page"]])}">{name}</a>'
         else:
-            hs += f'<span class="hs no" style="{pos}" title="{esc(sp["label"])}: not visited yet"><span class="sr">{esc(sp["label"])}</span></span>'
+            hs += f'<span class="hs no" style="{pos}" title="{esc(sp["label"])}: not visited yet">{name}</span>'
     css = ""
     if kind not in KMAP_CSS_DONE:
         KMAP_CSS_DONE.append(kind)
