@@ -480,5 +480,145 @@
     "page": "route-20"
    }
   ]
+ },
+ "smap": {
+  "image": "img/sevii_map.jpg",
+  "size": [
+   556,
+   800
+  ],
+  "title": "The Sevii Islands map",
+  "spots": [
+   {
+    "label": "Mt. Ember",
+    "box": [
+     112,
+     42,
+     28,
+     28
+    ],
+    "page": null
+   },
+   {
+    "label": "Kindle Road",
+    "box": [
+     92,
+     80,
+     56,
+     92
+    ],
+    "page": null
+   },
+   {
+    "label": "One Island",
+    "box": [
+     90,
+     174,
+     40,
+     44
+    ],
+    "page": "one-island"
+   },
+   {
+    "label": "Treasure Beach",
+    "box": [
+     88,
+     216,
+     44,
+     20
+    ],
+    "page": null
+   },
+   {
+    "label": "Cape Brink",
+    "box": [
+     254,
+     136,
+     52,
+     28
+    ],
+    "page": "two-island--cape-brink"
+   },
+   {
+    "label": "Two Island",
+    "box": [
+     248,
+     164,
+     60,
+     40
+    ],
+    "page": "two-island"
+   },
+   {
+    "label": "Berry Forest",
+    "box": [
+     350,
+     184,
+     44,
+     34
+    ],
+    "page": "berry-forest"
+   },
+   {
+    "label": "Bond Bridge",
+    "box": [
+     388,
+     192,
+     24,
+     20
+    ],
+    "page": "bond-bridge"
+   },
+   {
+    "label": "Three Island",
+    "box": [
+     408,
+     184,
+     76,
+     72
+    ],
+    "page": "three-island"
+   },
+   {
+    "label": "Four Island",
+    "box": [
+     98,
+     294,
+     66,
+     64
+    ],
+    "page": null
+   },
+   {
+    "label": "Five Island",
+    "box": [
+     384,
+     380,
+     84,
+     76
+    ],
+    "page": null
+   },
+   {
+    "label": "Seven Island",
+    "box": [
+     126,
+     564,
+     64,
+     164
+    ],
+    "page": null
+   },
+   {
+    "label": "Six Island",
+    "box": [
+     336,
+     560,
+     70,
+     108
+    ],
+    "page": null
+   }
+  ]
  }
 }

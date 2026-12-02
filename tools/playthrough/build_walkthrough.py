@@ -445,10 +445,11 @@ def caught_panel(d):
 
 
 KMAP = {}
+SMAP = {}
 KMAP_CSS_DONE = []
 
 
-def kmap_html(spec, pages, current=None, compact=False):
+def kmap_html(spec, pages, current=None, compact=False, kind="kmap"):
     """The illustrated Kanto map: every label is a link to the page of the place when the run has one (dimmed otherwise); the labels of the
     current page are marked "you are here". The picture is embedded once, as a CSS background of .kmap-img, and shared by every page."""
     w, h = spec["size"]
@@ -463,13 +464,16 @@ def kmap_html(spec, pages, current=None, compact=False):
         else:
             hs += f'<span class="hs no" style="{pos}" title="{esc(sp["label"])}: not visited yet"><span class="sr">{esc(sp["label"])}</span></span>'
     css = ""
-    if not KMAP_CSS_DONE:
-        KMAP_CSS_DONE.append(1)
-        css = f'<style>.kmap-img{{background-image:url({data_uri(spec["image"])})}}</style>'
-    hint = ("Click a label to open that place's page. Outlined labels have a page, the gold ones are this page, dimmed ones are still ahead. (Map art: psypoke.org.)"
-            if not compact else "The Kanto map: gold = this page, outlined = other pages, dimmed = still ahead.")
-    return (f'{css}<div class="panel wide kmap{" compact" if compact else ""}"><h3>The Kanto map</h3><p class="hint">{hint}</p><div class="kmap-wrap">'
-            f'<div class="kmap-img" role="img" aria-label="Map of Kanto with the towns and routes" style="aspect-ratio:{w}/{h}"></div>{hs}</div></div>')
+    if kind not in KMAP_CSS_DONE:
+        KMAP_CSS_DONE.append(kind)
+        css = f'<style>.{kind}-img{{background-image:url({data_uri(spec["image"])})}}</style>'
+    title = spec.get("title", "The Kanto map")
+    region = "Kanto" if kind == "kmap" else "the Sevii Islands"
+    credit = " (Map art: psypoke.org.)" if kind == "kmap" else ""
+    hint = (f"Click a place to open its page. Outlined places have a page, the gold ones are this page, dimmed ones are still ahead.{credit}"
+            if not compact else f"{title}: gold = this page, outlined = other pages, dimmed = still ahead.")
+    return (f'{css}<div class="panel wide kmap {kind}{" compact" if compact else ""}"><h3>{esc(title)}</h3><p class="hint">{hint}</p><div class="kmap-wrap">'
+            f'<div class="kmap-img {kind}-img" role="img" aria-label="Map of {region} with its places" style="aspect-ratio:{w}/{h}"></div>{hs}</div></div>')
 
 
 def places_html(p):
@@ -493,7 +497,14 @@ def area_html(p, n):
         if par:
             lede = f'<p class="crumb"><a href="#{par["id"]}">← {esc(par["tab"])}</a> · a place in {esc(par["tab"])}</p>' + lede
     if KMAP and not p.get("parent"):
-        lede = kmap_html(KMAP, PAGES, current=p["id"], compact=p["id"] != "intro") + lede
+        # the Sevii pages show the Sevii map, the others the Kanto map, the start page both
+        on_sevii = SMAP and p["id"] in {sp.get("page") for sp in SMAP["spots"]}
+        if p["id"] == "intro":
+            lede = kmap_html(KMAP, PAGES, current=p["id"]) + (kmap_html(SMAP, PAGES, current=p["id"], kind="smap") if SMAP else "") + lede
+        elif on_sevii:
+            lede = kmap_html(SMAP, PAGES, current=p["id"], compact=True, kind="smap") + lede
+        else:
+            lede = kmap_html(KMAP, PAGES, current=p["id"], compact=True) + lede
     lede += places_html(p)
     ref = ""
     specs = d["map"] if isinstance(d.get("map"), list) else [d["map"]] if d.get("map") else []
@@ -662,6 +673,7 @@ def main(out):
     global PAGES
     PAGES = pages
     KMAP.update(next((pg["data"]["kmap"] for pg in pages if pg["data"].get("kmap")), {}))
+    SMAP.update(next((pg["data"]["smap"] for pg in pages if pg["data"].get("smap")), {}))
     top = [p for p in pages if not p.get("parent")]
     num = {p["id"]: str(i + 1) for i, p in enumerate(top)}
     for p in pages:
